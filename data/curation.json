@@ -649,6 +649,14 @@
    "feasibility": "중",
    "recommend": true,
    "fitReason": "AI 캐릭터·생성형AI 영상 기획·제작으로 AI 드라마 자체제작 경험과 연결, 다만 소셜앱 캐릭터 기획 중심"
+  },
+  "wife-ktstudiogenie-youtube-content-business-pd": {
+   "fitScore": 60,
+   "feasibility": "중",
+   "recommend": true,
+   "fitReason": "KT 계열, 경력 10년 내외·생성형AI 제작 도입으로 기획·제작·AI 숏드라마 경험과 연결, 다만 유튜브 사업 중심",
+   "status": "check",
+   "note": "공식 페이지 미확인. 원티드 상세·API 접속 실패, 검색결과에만 노출"
   }
  },
  "add": [

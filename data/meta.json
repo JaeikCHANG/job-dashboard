@@ -1,41 +1,41 @@
 {
- "lastRun": "2026-11-28T09:40:00+09:00",
+ "lastRun": "2026-11-29T09:35:00+09:00",
  "by": "예약 보강(재익 계정)",
  "sources": [
   {
    "name": "원티드 API",
    "ok": false,
    "lastSuccess": "2026-11-26",
-   "note": "오늘 가져오기 권한 시간 초과로 확인 실패, 기존 상태 유지",
-   "lastAttempt": "2026-11-28"
+   "note": "11/29 가져오기 권한 시간 초과로 확인 실패, 기존 상태 유지",
+   "lastAttempt": "2026-11-29"
   },
   {
    "name": "TikTok 채용페이지",
    "ok": false,
    "lastSuccess": "2026-11-27",
-   "lastAttempt": "2026-11-28",
-   "note": "오늘 가져오기 권한 시간 초과로 확인 실패, 기존 상태 유지"
+   "lastAttempt": "2026-11-29",
+   "note": "11/29 가져오기 권한 시간 초과로 확인 실패, 기존 상태 유지"
   },
   {
    "name": "인크루트",
    "ok": false,
    "lastSuccess": "2026-11-26",
-   "lastAttempt": "2026-11-28",
-   "note": "오늘 가져오기 권한 시간 초과로 확인 실패, 기존 상태 유지"
+   "lastAttempt": "2026-11-29",
+   "note": "11/29 가져오기 권한 시간 초과로 확인 실패, 기존 상태 유지"
   },
   {
    "name": "Disney Careers",
    "ok": false,
    "lastSuccess": "2026-11-26",
-   "note": "오늘 가져오기 권한 시간 초과로 확인 실패, 기존 상태 유지",
-   "lastAttempt": "2026-11-28"
+   "note": "11/29 가져오기 권한 시간 초과로 확인 실패, 기존 상태 유지",
+   "lastAttempt": "2026-11-29"
   },
   {
    "name": "Netflix Careers",
    "ok": false,
    "lastSuccess": "2026-11-26",
-   "note": "오늘 가져오기 권한 시간 초과로 확인 실패, 기존 상태 유지",
-   "lastAttempt": "2026-11-28"
+   "note": "11/29 가져오기 권한 시간 초과로 확인 실패, 기존 상태 유지",
+   "lastAttempt": "2026-11-29"
   },
   {
    "name": "필름메이커스",
@@ -55,27 +55,27 @@
   {
    "name": "HYBE 채용페이지(greetinghr)",
    "ok": false,
-   "lastAttempt": "2026-11-28",
+   "lastAttempt": "2026-11-29",
    "lastSuccess": "2026-11-26",
-   "note": "오늘 가져오기 권한 시간 초과로 확인 실패, 기존 상태 유지"
+   "note": "11/29 가져오기 권한 시간 초과로 확인 실패, 기존 상태 유지"
   },
   {
    "name": "쿠팡 채용페이지",
    "ok": false,
-   "lastAttempt": "2026-11-28",
-   "note": "오늘 가져오기 권한 시간 초과로 확인 실패, 기존 상태 유지"
+   "lastAttempt": "2026-11-29",
+   "note": "11/29 가져오기 권한 시간 초과로 확인 실패, 기존 상태 유지"
   },
   {
    "name": "Meitu 채용페이지",
    "ok": false,
-   "lastAttempt": "2026-11-28",
+   "lastAttempt": "2026-11-29",
    "lastSuccess": "2026-11-26",
-   "note": "오늘 가져오기 권한 시간 초과로 확인 실패, 기존 상태 유지"
+   "note": "11/29 가져오기 권한 시간 초과로 확인 실패, 기존 상태 유지"
   }
  ],
  "summary": {
   "new": 0,
-  "changed": 0,
+  "changed": 1,
   "closed": 0,
   "unreachable": 0
  },
