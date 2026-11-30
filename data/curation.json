@@ -149,8 +149,9 @@
    "feasibility": "하",
    "recommend": false,
    "fitReason": "리더급이나 웹소설 편집 분야로 영상 제작과 거리",
-   "status": "open",
-   "checkedDate": "2026-11-26"
+   "status": "check",
+   "checkedDate": "2026-11-26",
+   "note": "원티드 마감일(11/29) 경과, 11/30 공식 페이지 미확인(가져오기 권한 시간 초과)"
   },
   "wife-235-ai-commerce-video-pd": {
    "fitScore": 35,
