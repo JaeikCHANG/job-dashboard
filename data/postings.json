@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T08:14:22+09:00",
+ "lastUpdated": "2026-11-30T23:30:00+09:00",
  "items": [
   {
    "id": "wife-kinolights-youtube-pd-marketer",
@@ -1412,6 +1412,32 @@
    "status": "open",
    "checkedDate": "2026-11-29",
    "foundDate": "2026-11-29"
+  },
+  {
+   "id": "wife-witu-global-creator-content-pd",
+   "person": "wife",
+   "title": "글로벌 크리에이터 콘텐츠 PD",
+   "company": "윗유(witU)",
+   "url": "https://www.i-boss.co.kr/ab-2795-7529",
+   "deadline": null,
+   "source": "i-boss",
+   "note": "i-boss 상세페이지 WebFetch 차단(403)으로 마감일 미확인, 상시채용 추정. 기존 등록된 윗유 wd/368936, wd/392320과는 별개 공고",
+   "status": "open",
+   "checkedDate": "2026-11-30",
+   "foundDate": "2026-11-30"
+  },
+  {
+   "id": "wife-tving-content-global-acquisition-incruit",
+   "person": "wife",
+   "title": "Content 조직 경력채용 (글로벌콘텐츠수급)",
+   "company": "티빙(TVING)",
+   "url": "https://job.incruit.com/entry/jobpost.asp?job=2610280003182",
+   "deadline": "2026-11-15",
+   "source": "인크루트",
+   "note": "인크루트 재게시(인코딩 일부 깨짐). 기존 등록된 티빙 'Global Content Acquisition'(jobkorea 50260095, 마감 11/15)과 동일 직무로 추정되나 URL이 달라 별도 등록",
+   "status": "closed",
+   "checkedDate": "2026-11-30",
+   "foundDate": "2026-11-30"
   }
  ]
 }
