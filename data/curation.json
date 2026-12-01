@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-27T09:50:00+09:00",
+ "lastUpdated": "2026-12-01T09:40:00+09:00",
  "note": "수동 검증·적합도 보강 데이터. postings.json 위에 덮어 표시됨(같은 id면 이 값 우선). 개인정보 없음.",
  "overrides": {
   "wife-hybe-pledis-video-content-planning": {
@@ -605,6 +605,11 @@
      "name": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50260095",
      "deadline": "2026-12-20"
+    },
+    {
+     "name": "인크루트",
+     "url": "https://job.incruit.com/entry/jobpost.asp?job=2610280003182",
+     "deadline": "2026-11-15"
     }
    ],
    "fitScore": 70,
@@ -658,6 +663,20 @@
    "fitReason": "KT 계열, 경력 10년 내외·생성형AI 제작 도입으로 기획·제작·AI 숏드라마 경험과 연결, 다만 유튜브 사업 중심",
    "status": "check",
    "note": "공식 페이지 미확인. 원티드 상세·API 접속 실패, 검색결과에만 노출"
+  },
+  "wife-witu-global-creator-content-pd": {
+   "fitScore": 35,
+   "feasibility": "상",
+   "recommend": false,
+   "fitReason": "글로벌 크리에이터 콘텐츠 실무 PD, CP·수급 경력 대비 직급 하향",
+   "status": "check",
+   "note": "공식 페이지 미확인. i-boss 플랫폼에서만 보임(상세 403), 상시채용 추정"
+  },
+  "wife-tving-content-global-acquisition-incruit": {
+   "fitScore": 70,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "해외 콘텐츠 수급 경력과 직접 일치하나 인크루트 재게시 중복 항목(대표: wife-tving-global-content-acquisition)"
   }
  },
  "add": [
