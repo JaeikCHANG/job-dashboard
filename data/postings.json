@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T23:30:00+09:00",
+ "lastUpdated": "2026-12-01T23:30:00+09:00",
  "items": [
   {
    "id": "wife-kinolights-youtube-pd-marketer",
@@ -1438,6 +1438,45 @@
    "status": "closed",
    "checkedDate": "2026-11-30",
    "foundDate": "2026-11-30"
+  },
+  {
+   "id": "wife-lottecultureworks-digital-content-planning-pd",
+   "person": "wife",
+   "title": "디지털 콘텐츠 기획 PD",
+   "company": "롯데컬처웍스",
+   "url": "https://www.wanted.co.kr/wd/393618",
+   "deadline": null,
+   "source": "원티드",
+   "note": "원티드 상세페이지 WebFetch 차단(403)으로 마감일 미확인. 영화별 화제 소재 발굴·숏폼/참여형 콘텐츠 기획, 온라인 캠페인 및 관객 반응 분석. 기존 등록된 같은 회사 'AI Studio' 공고(wd/394963)와는 별개",
+   "status": "open",
+   "checkedDate": "2026-12-01",
+   "foundDate": "2026-12-01"
+  },
+  {
+   "id": "wife-popmedia-video-production-pd",
+   "person": "wife",
+   "title": "영상제작 PD (1년 이상)",
+   "company": "팝미디어",
+   "url": "https://www.wanted.co.kr/wd/370383",
+   "deadline": null,
+   "source": "원티드",
+   "note": "원티드 상세페이지 WebFetch 차단(403)으로 마감일 미확인, 상시채용 추정",
+   "status": "open",
+   "checkedDate": "2026-12-01",
+   "foundDate": "2026-12-01"
+  },
+  {
+   "id": "wife-cnrcommerce-ad-video-pd",
+   "person": "wife",
+   "title": "광고 영상 PD (기획·제작)",
+   "company": "씨앤알커머스",
+   "url": "https://www.wanted.co.kr/wd/389033",
+   "deadline": null,
+   "source": "원티드",
+   "note": "원티드 상세페이지 WebFetch 차단(403)으로 마감일 미확인. 계약직. AI 도구 활용은 가산점이나 필수조건 아님, 광고 기획/제작 경력 중심",
+   "status": "open",
+   "checkedDate": "2026-12-01",
+   "foundDate": "2026-12-01"
   }
  ]
 }
