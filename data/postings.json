@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T23:30:00+09:00",
+ "lastUpdated": "2026-12-02T23:40:00+09:00",
  "items": [
   {
    "id": "wife-kinolights-youtube-pd-marketer",
@@ -1477,6 +1477,46 @@
    "status": "open",
    "checkedDate": "2026-12-01",
    "foundDate": "2026-12-01"
+  },
+  {
+   "id": "wife-starship-entertainment-content-pd",
+   "person": "wife",
+   "title": "영상 콘텐츠 제작 경력직 (유튜브 PD/콘텐츠기획)",
+   "company": "스타쉽엔터테인먼트",
+   "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=326574",
+   "deadline": "2026-12-31",
+   "source": "미디어잡",
+   "foundDate": "2026-12-02"
+  },
+  {
+   "id": "wife-ebroadcasting-content-pd",
+   "person": "wife",
+   "title": "콘텐츠 제작 PD (구독자 300만 유튜브 채널)",
+   "company": "이브로드캐스팅(주)",
+   "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=327012",
+   "deadline": "2026-12-04",
+   "source": "미디어잡",
+   "foundDate": "2026-12-02"
+  },
+  {
+   "id": "wife-avecmusiccompany-content-pd",
+   "person": "wife",
+   "title": "컨텐츠기획팀 · 영상 PD",
+   "company": "아베크뮤직컴퍼니",
+   "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=326149",
+   "deadline": null,
+   "source": "미디어잡",
+   "foundDate": "2026-12-02"
+  },
+  {
+   "id": "wife-boostrap-video-pd",
+   "person": "wife",
+   "title": "구매전환형 영상PD",
+   "company": "부스트랩",
+   "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=324245",
+   "deadline": null,
+   "source": "미디어잡",
+   "foundDate": "2026-12-02"
   }
  ]
 }
