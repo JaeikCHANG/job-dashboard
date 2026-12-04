@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-04T08:17:07+09:00",
+ "lastUpdated": "2026-12-04T23:14:38+09:00",
  "items": [
   {
    "id": "wife-kinolights-youtube-pd-marketer",
@@ -1517,6 +1517,19 @@
    "deadline": null,
    "source": "미디어잡",
    "foundDate": "2026-12-02"
+  },
+  {
+   "id": "wife-picorporation-content-pd-contract",
+   "person": "wife",
+   "title": "[계약직] 콘텐츠 제작 PD (1년)",
+   "company": "피아이코퍼레이션",
+   "url": "https://www.wanted.co.kr/wd/398236",
+   "deadline": null,
+   "source": "원티드",
+   "note": "WebFetch 403으로 마감일 직접 확인 불가(검색 스니펫 기준 상시채용 추정). 방송/유튜브 콘텐츠 PD, 경력 2년 이상, 포트폴리오 제출. 숏폼드라마 전문사는 아닌 뉴미디어 엔터테인먼트 기업",
+   "status": "open",
+   "checkedDate": "2026-12-04",
+   "foundDate": "2026-12-04"
   }
  ]
 }
