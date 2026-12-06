@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-06T08:10:59+09:00",
+ "lastUpdated": "2026-12-07T08:12:34+09:00",
  "items": [
   {
    "id": "wife-kinolights-youtube-pd-marketer",
@@ -1530,6 +1530,32 @@
    "status": "open",
    "checkedDate": "2026-12-04",
    "foundDate": "2026-12-04"
+  },
+  {
+   "id": "wife-aibooster-ai-video-content-creator",
+   "person": "wife",
+   "title": "AI 영상콘텐츠제작자",
+   "company": "에이아이부스터",
+   "url": "https://www.wanted.co.kr/wd/396944",
+   "deadline": null,
+   "source": "원티드",
+   "note": "AI콘텐츠PD 키워드 검색. 경력 3년 이상, 상시채용(원티드 active 확인)",
+   "status": "open",
+   "checkedDate": "2026-12-07",
+   "foundDate": "2026-12-07"
+  },
+  {
+   "id": "wife-mel-ai-content-pd",
+   "person": "wife",
+   "title": "AI 콘텐츠 PD (1년 계약직)",
+   "company": "Mel(멜)",
+   "url": "https://www.wanted.co.kr/wd/400202",
+   "deadline": null,
+   "source": "원티드",
+   "note": "AI콘텐츠PD 키워드 검색. AI 캐릭터 콘셉트/스토리 기획, 경력 1~5년, 상시채용(원티드 active 확인)",
+   "status": "open",
+   "checkedDate": "2026-12-07",
+   "foundDate": "2026-12-07"
   }
  ]
 }
