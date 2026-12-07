@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-07T08:12:34+09:00",
+ "lastUpdated": "2026-12-07T23:30:00+09:00",
  "items": [
   {
    "id": "wife-kinolights-youtube-pd-marketer",
@@ -1553,6 +1553,19 @@
    "deadline": null,
    "source": "원티드",
    "note": "AI콘텐츠PD 키워드 검색. AI 캐릭터 콘셉트/스토리 기획, 경력 1~5년, 상시채용(원티드 active 확인)",
+   "status": "open",
+   "checkedDate": "2026-12-07",
+   "foundDate": "2026-12-07"
+  },
+  {
+   "id": "wife-mym-entertainment-broadcast-video-planning-pd",
+   "person": "wife",
+   "title": "방송/영상 기획 PD 경력 채용",
+   "company": "엠와이엠(MYM Entertainment)",
+   "url": "https://job.incruit.com/entry/jobpost.asp?job=2611300000120",
+   "deadline": "2026-12-30",
+   "source": "인크루트",
+   "note": "WebFetch로 마감일(12/30) 및 접수중 확인(11/30 접수시작). 기존 등록된 MYM 프로그램 기획/편성 PD(job=2610270000170, 마감 11/26)와는 별개의 신규 공고",
    "status": "open",
    "checkedDate": "2026-12-07",
    "foundDate": "2026-12-07"
