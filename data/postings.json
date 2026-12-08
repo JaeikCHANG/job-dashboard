@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-07T23:30:00+09:00",
+ "lastUpdated": "2026-12-09T08:13:14+09:00",
  "items": [
   {
    "id": "wife-kinolights-youtube-pd-marketer",
@@ -1569,6 +1569,58 @@
    "status": "open",
    "checkedDate": "2026-12-07",
    "foundDate": "2026-12-07"
+  },
+  {
+   "id": "wife-studiooverlap-mimimnu-content-pd",
+   "person": "wife",
+   "title": "미미미누 유튜브 채널 콘텐츠 PD",
+   "company": "스튜디오오버랩",
+   "url": "https://www.wanted.co.kr/wd/371527",
+   "deadline": null,
+   "source": "원티드",
+   "note": "원티드 상세페이지 WebFetch 차단(403)으로 마감일 미확인, 검색결과 기준 모집중 추정. 기존 등록된 '팀장' 포지션(wd/379044)과는 별개 공고",
+   "status": "open",
+   "checkedDate": "2026-12-08",
+   "foundDate": "2026-12-08"
+  },
+  {
+   "id": "wife-dmicro-podcast-studio-video-pd",
+   "person": "wife",
+   "title": "글로벌 팟캐스트 스튜디오 촬영/편집 영상 PD",
+   "company": "드미크로",
+   "url": "https://www.wanted.co.kr/wd/364477",
+   "deadline": null,
+   "source": "원티드",
+   "note": "원티드 상세페이지 WebFetch 차단(403)으로 마감일 미확인, 검색결과 기준 모집중 추정",
+   "status": "open",
+   "checkedDate": "2026-12-08",
+   "foundDate": "2026-12-08"
+  },
+  {
+   "id": "wife-dropshot-ai-creative-pd",
+   "person": "wife",
+   "title": "AI Creative PD (생성형AI 숏폼/미드폼 제작)",
+   "company": "드롭샷",
+   "url": "https://www.wanted.co.kr/wd/383329",
+   "deadline": null,
+   "source": "원티드",
+   "note": "AI 콘텐츠 PD 키워드 검색. 생성형AI로 숏폼/미드폼 제작, PD 경력 3년 이상. 원티드 상세페이지 WebFetch 차단(403)으로 마감일 미확인",
+   "status": "open",
+   "checkedDate": "2026-12-08",
+   "foundDate": "2026-12-08"
+  },
+  {
+   "id": "wife-aifreaks-ai-video-content-editor",
+   "person": "wife",
+   "title": "인스타그램·유튜브 영상 콘텐츠 에디터 (AI 활용)",
+   "company": "에이아이프릭스",
+   "url": "https://www.wanted.co.kr/wd/398942",
+   "deadline": null,
+   "source": "원티드",
+   "note": "AI 콘텐츠 PD 키워드 검색. 원티드 상세페이지 WebFetch 차단(403)으로 마감일 미확인",
+   "status": "open",
+   "checkedDate": "2026-12-08",
+   "foundDate": "2026-12-08"
   }
  ]
 }
