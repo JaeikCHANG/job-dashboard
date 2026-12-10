@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-10T08:12:09+09:00",
+ "lastUpdated": "2026-12-11T08:12:15+09:00",
  "items": [
   {
    "id": "wife-kinolights-youtube-pd-marketer",
@@ -1621,6 +1621,32 @@
    "status": "open",
    "checkedDate": "2026-12-08",
    "foundDate": "2026-12-08"
+  },
+  {
+   "id": "wife-imboxkorea-video-content-pd",
+   "person": "wife",
+   "title": "영상 콘텐츠 PD (유튜브·인스타그램 운영)",
+   "company": "아이엠박스코리아",
+   "url": "https://www.wanted.co.kr/wd/390096",
+   "deadline": null,
+   "source": "원티드",
+   "note": "원티드 상세페이지 WebFetch 차단(403)으로 마감일 미확인, 검색결과 기준 모집중으로 추정",
+   "status": "open",
+   "checkedDate": "2026-12-11",
+   "foundDate": "2026-12-11"
+  },
+  {
+   "id": "wife-phent-tiktok-group-live-pd",
+   "person": "wife",
+   "title": "틱톡 그룹 라이브 총괄 PD (무대총괄·팀 운영, 경력 1년 이상)",
+   "company": "디에이치앤드컴퍼니(PH엔터테인먼트)",
+   "url": "https://www.wanted.co.kr/wd/398069",
+   "deadline": null,
+   "source": "원티드",
+   "note": "2순위 숏폼전문 티어 인접. 원티드 상세페이지 WebFetch 차단(403)으로 마감일 미확인, 검색결과 기준 모집중으로 추정. 기존 등록된 PH엔터테인먼트 공고들과는 별개(틱톡 라이브 총괄 직무)",
+   "status": "open",
+   "checkedDate": "2026-12-11",
+   "foundDate": "2026-12-11"
   }
  ]
 }
