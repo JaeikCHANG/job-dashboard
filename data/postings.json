@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-12T08:14:08+09:00",
+ "lastUpdated": "2026-12-13T08:13:36+09:00",
  "items": [
   {
    "id": "wife-kinolights-youtube-pd-marketer",
@@ -1647,6 +1647,45 @@
    "status": "open",
    "checkedDate": "2026-12-11",
    "foundDate": "2026-12-11"
+  },
+  {
+   "id": "wife-mym-entertainment-film-pd-incruit",
+   "person": "wife",
+   "title": "영화·방송 PD 경력 채용",
+   "company": "엠와이엠(MYM Entertainment)",
+   "url": "https://job.incruit.com/entry/jobpost.asp?job=2611300000119",
+   "deadline": "2026-12-30",
+   "source": "인크루트",
+   "note": "기존 등록된 MYM '방송/영상 기획 PD'(job=2611300000120)와 같은 날 게시된 별개 공고번호. 인코딩 깨짐으로 정확한 직무명 미확인(영화·방송 PD 추정), 마감 12/30 확인",
+   "status": "open",
+   "checkedDate": "2026-12-12",
+   "foundDate": "2026-12-12"
+  },
+  {
+   "id": "wife-eostudio-global-production-media-pd",
+   "person": "wife",
+   "title": "[EO] Global Production/Media PD",
+   "company": "EO STUDIO",
+   "url": "https://inthiswork.com/archives/419774",
+   "deadline": null,
+   "source": "inthiswork.com",
+   "note": "기존 등록된 EO STUDIO 공고들과 별개(글로벌 프로덕션/미디어 PD). 마감일 페이지에 명시 안 됨, 상시채용 추정",
+   "status": "open",
+   "checkedDate": "2026-12-12",
+   "foundDate": "2026-12-12"
+  },
+  {
+   "id": "wife-episoden-global-content-pd",
+   "person": "wife",
+   "title": "콘텐츠 PD (글로벌 영어 플랫폼)",
+   "company": "Episoden",
+   "url": "https://www.wanted.co.kr/wd/389796",
+   "deadline": null,
+   "source": "원티드",
+   "note": "글로벌 영어 숏폼 콘텐츠 플랫폼. 원티드 상세페이지 WebFetch 차단(403)으로 마감일/정확한 직무명 미확인, 검색 스니펫 기준 기획-촬영-편집-성과분석 담당 PD로 추정",
+   "status": "open",
+   "checkedDate": "2026-12-12",
+   "foundDate": "2026-12-12"
   }
  ]
 }
