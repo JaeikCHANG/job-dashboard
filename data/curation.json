@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-14T13:10:00+09:00",
+ "lastUpdated": "2026-12-14T13:40:00+09:00",
  "note": "수동 검증·적합도 보강 데이터. postings.json 위에 덮어 표시됨(같은 id면 이 값 우선). 개인정보 없음.",
  "overrides": {
   "wife-hybe-pledis-video-content-planning": {
@@ -400,8 +400,8 @@
   "wife-novellastudio-ai-drama-content-pd-2": {
    "fitScore": 60,
    "feasibility": "상",
-   "recommend": false,
-   "fitReason": "AI 드라마 콘텐츠 PD, AI 숏드라마 제작 경험과 일치. 직급은 실무급 / 소규모·성장 근거 부족으로 추천 제외(인원 7명, 시드 단계)"
+   "recommend": true,
+   "fitReason": "AI 드라마 콘텐츠 PD, AI 숏드라마 제작 경험과 일치. 직급은 실무급 / 소규모(7명)지만 여성향 AI 드라마 플랫폼 노벨라플레이 해외 이용자 비중 약 60%(회사 공고 기준), 업계 평판 양호(사용자 확인)"
   },
   "wife-vigloo-spoonlabs-ai-shortdrama-executive-producer": {
    "fitScore": 70,
