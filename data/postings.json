@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-14T08:12:48+09:00",
+ "lastUpdated": "2026-12-14T23:15:00+09:00",
  "items": [
   {
    "id": "wife-kinolights-youtube-pd-marketer",
@@ -1686,6 +1686,32 @@
    "status": "open",
    "checkedDate": "2026-12-12",
    "foundDate": "2026-12-12"
+  },
+  {
+   "id": "wife-davinci-communication-pd-ad-389962",
+   "person": "wife",
+   "title": "촬영・연출 PD / AD",
+   "company": "다빈치커뮤니케이션",
+   "url": "https://www.wanted.co.kr/wd/389962",
+   "deadline": null,
+   "source": "원티드",
+   "note": "일반 PD 채용 검색(사람인/잡코리아/원티드)에서 발견. 원티드 상세페이지 WebFetch 차단(403)으로 마감일 미확인, 검색결과 기준 모집중으로 추정. 광고영상 제작사",
+   "status": "open",
+   "checkedDate": "2026-12-14",
+   "foundDate": "2026-12-14"
+  },
+  {
+   "id": "wife-davinci-communication-video-pd-398668",
+   "person": "wife",
+   "title": "영상PD (촬영PD・연출PD)",
+   "company": "다빈치커뮤니케이션",
+   "url": "https://www.wanted.co.kr/wd/398668",
+   "deadline": null,
+   "source": "원티드",
+   "note": "일반 PD 채용 검색(사람인/잡코리아/원티드)에서 발견. 원티드 상세페이지 WebFetch 차단(403)으로 마감일 미확인, 검색결과 기준 모집중으로 추정. 기존 등록된 같은 회사 wd/389962와는 별개 공고",
+   "status": "open",
+   "checkedDate": "2026-12-14",
+   "foundDate": "2026-12-14"
   }
  ]
 }
