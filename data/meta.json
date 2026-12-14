@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-14T11:20:00+09:00",
+ "lastRun": "2026-12-14T12:30:00+09:00",
  "by": "예약 보강(재익 계정)",
  "sources": [
   {
@@ -85,11 +85,18 @@
    "lastAttempt": "2026-12-14",
    "lastSuccess": "2026-12-14",
    "note": "12/14 확인(마감 2건). 아이보스 ab-2795-7529 client error"
+  },
+  {
+   "name": "ShowbizJobs(서울)",
+   "ok": true,
+   "lastAttempt": "2026-12-14",
+   "lastSuccess": "2026-12-14",
+   "note": "글로벌 엔터 기업 서울 공고 목록(47건). 넷플릭스·디즈니·Eyeline·Deluxe 등"
   }
  ],
  "summary": {
-  "new": 2,
-  "changed": 29,
+  "new": 3,
+  "changed": 37,
   "closed": 10,
   "unreachable": 0
  },
