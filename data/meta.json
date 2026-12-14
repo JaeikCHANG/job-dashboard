@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-14T12:30:00+09:00",
+ "lastRun": "2026-12-14T13:10:00+09:00",
  "by": "예약 보강(재익 계정)",
  "sources": [
   {
@@ -96,7 +96,7 @@
  ],
  "summary": {
   "new": 3,
-  "changed": 37,
+  "changed": 40,
   "closed": 10,
   "unreachable": 0
  },

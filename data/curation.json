@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-14T12:30:00+09:00",
+ "lastUpdated": "2026-12-14T13:10:00+09:00",
  "note": "수동 검증·적합도 보강 데이터. postings.json 위에 덮어 표시됨(같은 id면 이 값 우선). 개인정보 없음.",
  "overrides": {
   "wife-hybe-pledis-video-content-planning": {
@@ -30,7 +30,7 @@
    "fitScore": 60,
    "feasibility": "상",
    "recommend": true,
-   "fitReason": "AI 숏드라마 제작과 직접 일치, 단 1년 계약직·실무급",
+   "fitReason": "AI 숏드라마 제작과 직접 일치, 단 1년 계약직·실무급 / 스푼랩스: 2026 상반기 매출 약 78%↑, 비글루 매출 약 6.5배↑, 국내 숏드라마 앱 매출 상위권, 2028 상장 목표(지디넷·한경 보도) — 성장 중",
    "status": "open",
    "checkedDate": "2026-11-26"
   },
@@ -38,7 +38,7 @@
    "fitScore": 55,
    "feasibility": "하",
    "recommend": false,
-   "fitReason": "기획PD 리더급, 필수 10년 이상이라 9년 경력은 경계선 / 소규모 회사라 성장 환경(뛰어난 동료·글로벌·대기업) 기준 추천 제외",
+   "fitReason": "기획PD 리더급, 필수 10년 이상이라 9년 경력은 경계선 / 소규모·성장 근거 미확인으로 추천 제외",
    "status": "check",
    "checkedDate": "2026-11-26",
    "note": "공식 페이지 미확인. 씨네21 9/7 게시, 마감일 없음(60일 초과)"
@@ -292,7 +292,7 @@
    "fitScore": 60,
    "feasibility": "상",
    "recommend": false,
-   "fitReason": "AI 콘텐츠 프로듀서, 생성형 AI 영상 제작 경험 활용 / 소규모 회사라 성장 환경(뛰어난 동료·글로벌·대기업) 기준 추천 제외",
+   "fitReason": "AI 콘텐츠 프로듀서, 생성형 AI 영상 제작 경험 활용 / 소규모·성장 근거 부족으로 추천 제외(인원 10명, 최근 1년 퇴사 6명(THE VC 기준))",
    "status": "check",
    "checkedDate": "2026-11-26",
    "note": "공식 페이지 미확인. 리멤버에는 채용 시 마감으로 모집 중"
@@ -334,8 +334,8 @@
   "wife-unx-ai-content-producer": {
    "fitScore": 55,
    "feasibility": "상",
-   "recommend": false,
-   "fitReason": "AI 콘텐츠 프로듀서(AI 캐릭터), 기획·프로듀싱 역량 활용 / 소규모 회사라 성장 환경(뛰어난 동료·글로벌·대기업) 기준 추천 제외",
+   "recommend": true,
+   "fitReason": "AI 콘텐츠 프로듀서(AI 캐릭터), 기획·프로듀싱 역량 활용 / 소규모지만 2026-07 카카오벤처스 등 시드 투자 유치(보도 기준) — 성장 중 스타트업, 역할 범위 넓을 가능성",
    "status": "unreachable",
    "note": "원티드 API robots 차단으로 자동 확인 불가"
   },
@@ -358,7 +358,7 @@
    "fitScore": 55,
    "feasibility": "상",
    "recommend": false,
-   "fitReason": "AI 숏드라마 시리즈 프로듀서, 직무 일치. 단 1~5년 계약직 / 소규모 회사라 성장 환경(뛰어난 동료·글로벌·대기업) 기준 추천 제외"
+   "fitReason": "AI 숏드라마 시리즈 프로듀서, 직무 일치. 단 1~5년 계약직 / 소규모·성장 근거 부족으로 추천 제외(마지막 투자 2022 시리즈A)"
   },
   "wife-nextplayer-brand-content-pd": {
    "fitScore": 30,
@@ -401,13 +401,13 @@
    "fitScore": 60,
    "feasibility": "상",
    "recommend": false,
-   "fitReason": "AI 드라마 콘텐츠 PD, AI 숏드라마 제작 경험과 일치. 직급은 실무급 / 소규모 회사라 성장 환경(뛰어난 동료·글로벌·대기업) 기준 추천 제외"
+   "fitReason": "AI 드라마 콘텐츠 PD, AI 숏드라마 제작 경험과 일치. 직급은 실무급 / 소규모·성장 근거 부족으로 추천 제외(인원 7명, 시드 단계)"
   },
   "wife-vigloo-spoonlabs-ai-shortdrama-executive-producer": {
    "fitScore": 70,
    "feasibility": "상",
    "recommend": true,
-   "fitReason": "AI 숏드라마 제작 총괄 역할, 중국어·영어 우대와 일치. 단 1년 계약직",
+   "fitReason": "AI 숏드라마 제작 총괄 역할, 중국어·영어 우대와 일치. 단 1년 계약직 / 스푼랩스: 2026 상반기 매출 약 78%↑, 비글루 매출 약 6.5배↑, 국내 숏드라마 앱 매출 상위권, 2028 상장 목표(지디넷·한경 보도) — 성장 중",
    "checkedDate": "2026-11-25",
    "note": "원티드 API로 모집 중 확인"
   },
@@ -663,7 +663,7 @@
    "fitScore": 55,
    "feasibility": "중",
    "recommend": false,
-   "fitReason": "AI 캐릭터·생성형AI 영상 기획·제작으로 AI 드라마 자체제작 경험과 연결, 다만 소셜앱 캐릭터 기획 중심 / 소규모 회사라 성장 환경(뛰어난 동료·글로벌·대기업) 기준 추천 제외"
+   "fitReason": "AI 캐릭터·생성형AI 영상 기획·제작으로 AI 드라마 자체제작 경험과 연결, 다만 소셜앱 캐릭터 기획 중심 / 소규모·성장 근거 미확인으로 추천 제외"
   },
   "wife-ktstudiogenie-youtube-content-business-pd": {
    "fitScore": 60,
@@ -713,7 +713,7 @@
    "fitScore": 60,
    "feasibility": "중",
    "recommend": false,
-   "fitReason": "영화/드라마 기획 PD 5년+: 원작 IP(웹툰·웹소설) 검토·발굴 — 한중 합작 기획·IP 거래 경력과 맞음. 배우 소속사 제작 조직이라 규모·처우 확인 필요 / 소규모 회사라 성장 환경(뛰어난 동료·글로벌·대기업) 기준 추천 제외"
+   "fitReason": "영화/드라마 기획 PD 5년+: 원작 IP(웹툰·웹소설) 검토·발굴 — 한중 합작 기획·IP 거래 경력과 맞음. 배우 소속사 제작 조직이라 규모·처우 확인 필요 / 소규모·성장 근거 미확인으로 추천 제외"
   },
   "wife-mym-entertainment-film-pd-incruit": {
    "status": "check",
@@ -1029,7 +1029,7 @@
    "fitScore": 70,
    "feasibility": "중",
    "recommend": false,
-   "fitReason": "웹툰·웹소설 IP 발굴→숏폼드라마화, 외부 제작사 관리·라이선싱(3~7년, 영어·중국어 우대) — IP 거래·숏드라마 제작·중국어 강점과 일치 / 소규모 회사라 성장 환경(뛰어난 동료·글로벌·대기업) 기준 추천 제외",
+   "fitReason": "웹툰·웹소설 IP 발굴→숏폼드라마화, 외부 제작사 관리·라이선싱(3~7년, 영어·중국어 우대) — IP 거래·숏드라마 제작·중국어 강점과 일치 / 소규모·성장 근거 부족으로 추천 제외(성장 지표(투자·매출) 미확인 — 확인되면 추천 전환 검토)",
    "note": "공식 페이지 미확인. 원티드 API 저장본(11/13) 기준 active, 마감일 없음 — 현재 모집 여부 직접 확인 필요"
   },
   {
