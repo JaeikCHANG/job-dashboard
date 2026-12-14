@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-25T11:30:00+09:00",
+ "lastUpdated": "2026-12-14T11:20:00+09:00",
  "companies": [
   {
    "name": "Meitu",
@@ -244,6 +244,14 @@
    "url": "https://techcrunch.com/2026/07/13/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b/",
    "type": "투자",
    "summary": "기업가치 20억 달러 이상. 해외 사업 확대 단계라 한국 담당 채용 가능성 모니터링"
+  },
+  {
+   "date": "2026-05-03",
+   "company": "TikTok / ByteDance",
+   "title": "ByteDance, 영상 AI 모델로 한국 B2B 사업 확대",
+   "url": "https://en.sedaily.com/technology/2026/05/03/bytedance-expands-korea-b2b-push-with-video-ai-model",
+   "type": "진출",
+   "summary": "서울경제 영문판 보도(제목 기준). 한국 기업 대상 영상 생성 AI 공급 확대 — 한국 담당 BD·솔루션 채용 가능성 모니터링"
   }
  ]
 }

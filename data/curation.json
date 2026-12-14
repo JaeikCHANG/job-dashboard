@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T09:40:00+09:00",
+ "lastUpdated": "2026-12-14T11:20:00+09:00",
  "note": "수동 검증·적합도 보강 데이터. postings.json 위에 덮어 표시됨(같은 id면 이 값 우선). 개인정보 없음.",
  "overrides": {
   "wife-hybe-pledis-video-content-planning": {
@@ -149,9 +149,9 @@
    "feasibility": "하",
    "recommend": false,
    "fitReason": "리더급이나 웹소설 편집 분야로 영상 제작과 거리",
-   "status": "check",
-   "checkedDate": "2026-11-26",
-   "note": "원티드 마감일(11/29) 경과, 11/30 공식 페이지 미확인(가져오기 권한 시간 초과)"
+   "status": "closed",
+   "checkedDate": "2026-12-14",
+   "note": "원티드 API 마감일(2026-11-29) 경과"
   },
   "wife-235-ai-commerce-video-pd": {
    "fitScore": 35,
@@ -227,7 +227,7 @@
    "recommend": false,
    "fitReason": "10/2 같은 직무 서류 탈락. 필수: 대형 스튜디오·OTT 시리즈 개발·제작 8~10년",
    "status": "open",
-   "checkedDate": "2026-11-26"
+   "checkedDate": "2026-12-14"
   },
   "wife-disney-specialist-programming-2610": {
    "fitScore": 55,
@@ -235,7 +235,7 @@
    "recommend": true,
    "fitReason": "디즈니+ 편성·큐레이션, 요건(2년+) 충족. 직급이 낮아 연봉 하락 가능",
    "status": "open",
-   "checkedDate": "2026-11-26"
+   "checkedDate": "2026-12-14"
   },
   "wife-coupangplay-tvod-content-ops": {
    "fitScore": 40,
@@ -251,7 +251,7 @@
    "recommend": true,
    "fitReason": "AI 숏드라마 제작 총괄과 직결. 필수 제작 10년+·AI 툴 실무 요구로 도전 지원",
    "status": "open",
-   "checkedDate": "2026-11-26"
+   "checkedDate": "2026-12-14"
   },
   "wife-netty-ai-drama-pd-intern": {
    "fitScore": 10,
@@ -284,9 +284,9 @@
    "feasibility": "중",
    "recommend": true,
    "fitReason": "프로그램 기획·편성 경력직, 11/26 마감",
-   "status": "check",
-   "checkedDate": "2026-11-26",
-   "note": "공식 페이지 미확인. 인크루트 마감 11/26(오늘) 23:59, 모집 중 표시"
+   "status": "closed",
+   "checkedDate": "2026-12-14",
+   "note": "인크루트 \"마감된 공고\" 표시(접수 10/27~11/26). 같은 회사 11/30 재공고는 별도 항목"
   },
   "wife-madeon-ai-content-producer": {
    "fitScore": 60,
@@ -301,15 +301,19 @@
    "fitScore": 30,
    "feasibility": "상",
    "recommend": false,
-   "fitReason": "모션그래픽·AI 영상 실무"
+   "fitReason": "모션그래픽·AI 영상 실무",
+   "status": "closed",
+   "checkedDate": "2026-12-14",
+   "note": "원티드 API 마감일(2026-11-08) 경과"
   },
   "wife-phent-ai-first-content-pd": {
    "fitScore": 30,
    "feasibility": "상",
    "recommend": false,
    "fitReason": "경력 1~5년 실무급",
-   "status": "unreachable",
-   "note": "i-boss 페이지 접속 오류, 마감 여부 미확인"
+   "status": "closed",
+   "note": "아이보스 게시글 마감 표시(마감일 11/26)",
+   "checkedDate": "2026-12-14"
   },
   "wife-bmymarketer-shortform-pd": {
    "fitScore": 20,
@@ -380,7 +384,10 @@
    "fitScore": 25,
    "feasibility": "중",
    "recommend": false,
-   "fitReason": "유튜브 채널 PD 3~6년"
+   "fitReason": "유튜브 채널 PD 3~6년",
+   "status": "closed",
+   "checkedDate": "2026-12-14",
+   "note": "원티드 API 마감일(2026-11-15) 경과"
   },
   "wife-novellastudio-ai-drama-creator": {
    "fitScore": 40,
@@ -459,7 +466,7 @@
    "recommend": true,
    "fitReason": "제작 혁신(AI 포함) 디렉터급, 팀 관리·대형 제작 경력 요구 예상, 요건 미확인",
    "status": "open",
-   "checkedDate": "2026-11-26"
+   "checkedDate": "2026-12-14"
   },
   "wife-disney-senior-specialist-programming-2611": {
    "fitScore": 65,
@@ -513,7 +520,7 @@
    "recommend": false,
    "fitReason": "외주관리·제작 행정 계약직",
    "status": "open",
-   "checkedDate": "2026-11-26"
+   "checkedDate": "2026-12-14"
   },
   "wife-disney-manager-local-content-acquisition": {
    "fitScore": 60,
@@ -543,7 +550,7 @@
   },
   "wife-hybe-bighitmusic-production-coordinator-txt": {
    "status": "open",
-   "checkedDate": "2026-11-26",
+   "checkedDate": "2026-12-14",
    "fitScore": 30,
    "feasibility": "중",
    "recommend": false,
@@ -551,7 +558,7 @@
   },
   "wife-hybe-pledis-artist-production-team-lead-svt": {
    "status": "open",
-   "checkedDate": "2026-11-26",
+   "checkedDate": "2026-12-14",
    "fitScore": 25,
    "feasibility": "하",
    "recommend": false,
@@ -559,7 +566,7 @@
   },
   "wife-hybe-pledis-photo-content-planning": {
    "status": "open",
-   "checkedDate": "2026-11-26",
+   "checkedDate": "2026-12-14",
    "fitScore": 10,
    "feasibility": "하",
    "recommend": false,
@@ -574,12 +581,13 @@
    "fitReason": "사진 촬영·리터칭 실무 직무"
   },
   "wife-lottecultureworks-ai-content-production-pd": {
-   "status": "unreachable",
-   "note": "원티드 API robots 차단으로 자동 확인 불가",
+   "status": "closed",
+   "note": "원티드 API 마감일(2026-11-09) 경과",
    "fitScore": 55,
    "feasibility": "중",
    "recommend": true,
-   "fitReason": "대기업 계열 AI 콘텐츠 제작 PD, AI 숏드라마 제작 경험과 일치. 마감일 11/09 경과 여부 확인 필요"
+   "fitReason": "대기업 계열 AI 콘텐츠 제작 PD, AI 숏드라마 제작 경험과 일치. 마감일 11/09 경과 여부 확인 필요",
+   "checkedDate": "2026-12-14"
   },
   "wife-tving-ip-content-planning-pd": {
    "status": "closed",
@@ -618,9 +626,9 @@
    "fitReason": "해외 콘텐츠 수급·라이선스 협상 경력과 직접 일치(5년 이상)"
   },
   "wife-kinolights-youtube-pd-marketer": {
-   "status": "check",
-   "checkedDate": "2026-11-26",
-   "note": "공식 페이지 미확인. 씨네21 제목에 \"~12/6\" 표기(기존 마감일 11/15와 다름)",
+   "status": "closed",
+   "checkedDate": "2026-12-14",
+   "note": "씨네21 게시글 접수기간(~12/6) 경과 확인",
    "sources": [
     {
      "name": "씨네21",
@@ -634,21 +642,22 @@
    "fitReason": "YouTube PD 직함이나 IP 마케팅 중심, CP·제작 총괄 경력과 거리"
   },
   "wife-namerz-video-pd-beauty-lifestyle": {
-   "status": "check",
-   "checkedDate": "2026-11-26",
-   "note": "원티드 active이나 마감일 11/15 경과",
+   "status": "closed",
+   "checkedDate": "2026-12-14",
+   "note": "원티드 API 마감일(2026-11-15) 경과",
    "fitScore": 15,
    "feasibility": "상",
    "recommend": false,
    "fitReason": "뷰티 브랜드 영상 실무, 경력 방향과 거리"
   },
   "wife-medialinked-youtube-webvariety-shortform-pd": {
-   "status": "check",
-   "note": "마감일 11/16 경과, 오늘 원티드 확인 실패",
+   "status": "closed",
+   "note": "원티드 API 마감일(2026-11-16) 경과",
    "fitScore": 25,
    "feasibility": "상",
    "recommend": false,
-   "fitReason": "유튜브 웹예능·숏폼 실무 PD, 직급·방향 하향"
+   "fitReason": "유튜브 웹예능·숏폼 실무 PD, 직급·방향 하향",
+   "checkedDate": "2026-12-14"
   },
   "wife-mel-ai-content-pd": {
    "fitScore": 55,
@@ -677,6 +686,139 @@
    "feasibility": "중",
    "recommend": false,
    "fitReason": "해외 콘텐츠 수급 경력과 직접 일치하나 인크루트 재게시 중복 항목(대표: wife-tving-global-content-acquisition)"
+  },
+  "wife-ebroadcasting-content-pd": {
+   "status": "closed",
+   "checkedDate": "2026-12-14",
+   "note": "미디어잡 \"마감된 공고\" 표시(접수 11/20~12/4)",
+   "fitScore": 15,
+   "feasibility": "상",
+   "recommend": false,
+   "fitReason": "유튜브 채널 썸네일·숏폼 편집 실무(파견직), CP·기획 경력과 거리 멂"
+  },
+  "wife-starship-entertainment-content-pd": {
+   "status": "check",
+   "checkedDate": "2026-12-14",
+   "deadline": "2026-12-31",
+   "note": "공식 페이지 미확인. 미디어잡 게시 중(접수 9/29~12/31)",
+   "fitScore": 25,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "유튜브 PD·영상 촬영/편집 실무 중심(경력 1년+), CP·IP 기획 경력 대비 직급·업무 낮음"
+  },
+  "wife-mym-entertainment-broadcast-video-planning-pd": {
+   "status": "check",
+   "checkedDate": "2026-12-14",
+   "note": "공식 페이지 미확인. 인크루트 게시 중(접수 11/30~12/30, 채용 시 마감)",
+   "fitScore": 60,
+   "feasibility": "중",
+   "recommend": true,
+   "fitReason": "영화/드라마 기획 PD 5년+: 원작 IP(웹툰·웹소설) 검토·발굴 — 한중 합작 기획·IP 거래 경력과 맞음. 배우 소속사 제작 조직이라 규모·처우 확인 필요"
+  },
+  "wife-mym-entertainment-film-pd-incruit": {
+   "status": "check",
+   "checkedDate": "2026-12-14",
+   "note": "공식 페이지 미확인. 인크루트 게시 중(접수 11/30~12/30, 채용 시 마감)",
+   "fitScore": 55,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "영화/드라마 제작 PD 5년+(일정·스태핑) — 프로듀서 실무 경력과 맞으나 현장 제작관리 중심"
+  },
+  "wife-eostudio-global-production-media-pd": {
+   "status": "check",
+   "note": "공식 페이지 미확인. 인디스워크 저장본(12/13) 기준 상시채용",
+   "fitScore": 35,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "영어 기반 브랜디드·다큐·인터뷰 영상 PD, 촬영·후반 실무 비중 큼. 해외 출장·영어 인터뷰 가능은 강점"
+  },
+  "wife-avecmusiccompany-content-pd": {
+   "status": "check",
+   "note": "공식 페이지 미확인. 미디어잡 저장본(10월) 기준, 현재 상태 미확인",
+   "fitScore": 15,
+   "feasibility": "상",
+   "recommend": false,
+   "fitReason": "브랜드 SNS 영상 편집 실무, 경력 무관 포지션"
+  },
+  "wife-boostrap-video-pd": {
+   "status": "check",
+   "note": "공식 페이지 미확인. 미디어잡 저장본(10월) 기준, 현재 상태 미확인",
+   "fitScore": 10,
+   "feasibility": "상",
+   "recommend": false,
+   "fitReason": "커머스 광고 영상 촬영·편집, 경력과 무관"
+  },
+  "wife-lottecultureworks-digital-content-planning-pd": {
+   "fitScore": 40,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "영화 배급사 디지털 콘텐츠 기획 — 영화 업계 경력은 맞으나 세부 요건 미확인"
+  },
+  "wife-popmedia-video-production-pd": {
+   "fitScore": 20,
+   "feasibility": "상",
+   "recommend": false,
+   "fitReason": "영상 촬영·편집 실무 PD(1년+), CP 경력 대비 직급 낮음"
+  },
+  "wife-cnrcommerce-ad-video-pd": {
+   "fitScore": 15,
+   "feasibility": "상",
+   "recommend": false,
+   "fitReason": "커머스 광고 영상 기획·제작, 드라마·IP 경력과 거리 멂"
+  },
+  "wife-picorporation-content-pd-contract": {
+   "fitScore": 20,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "계약직 콘텐츠 제작 PD, 세부 요건 미확인"
+  },
+  "wife-aibooster-ai-video-content-creator": {
+   "fitScore": 30,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "생성형 AI 영상 제작 실무 — AI 숏드라마 경험 일부 활용 가능하나 제작 실무자 포지션"
+  },
+  "wife-studiooverlap-mimimnu-content-pd": {
+   "fitScore": 20,
+   "feasibility": "상",
+   "recommend": false,
+   "fitReason": "유튜브 채널 예능 PD 실무, 경력과 거리 있음"
+  },
+  "wife-dmicro-podcast-studio-video-pd": {
+   "fitScore": 15,
+   "feasibility": "상",
+   "recommend": false,
+   "fitReason": "팟캐스트 촬영·편집 실무"
+  },
+  "wife-dropshot-ai-creative-pd": {
+   "fitScore": 45,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "생성형 AI 숏폼/미드폼 제작 — AI 숏드라마 기획·제작 경험과 일부 일치, 광고 중심"
+  },
+  "wife-aifreaks-ai-video-content-editor": {
+   "fitScore": 15,
+   "feasibility": "상",
+   "recommend": false,
+   "fitReason": "SNS 영상 에디터(AI 활용), 편집 실무 중심"
+  },
+  "wife-imboxkorea-video-content-pd": {
+   "fitScore": 15,
+   "feasibility": "상",
+   "recommend": false,
+   "fitReason": "유튜브·인스타 운영 영상 PD, 경력과 거리 멂"
+  },
+  "wife-phent-tiktok-group-live-pd": {
+   "fitScore": 20,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "틱톡 그룹 라이브 무대 총괄, 라이브 커머스·엔터 운영 중심"
+  },
+  "wife-episoden-global-content-pd": {
+   "fitScore": 35,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "글로벌 영어 숏폼 콘텐츠 PD, 영어 기획 역량 필요. 상세 요건 미확인"
   }
  },
  "add": [
@@ -766,7 +908,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-11-26",
-   "checkedDate": "2026-11-26",
+   "checkedDate": "2026-12-14",
    "source": "Meitu 채용페이지",
    "sources": [
     {
@@ -789,9 +931,9 @@
    "company": "TikTok (ByteDance)",
    "url": "https://lifeattiktok.com/search/7600306145966606597",
    "deadline": null,
-   "status": "check",
+   "status": "open",
    "foundDate": "2026-11-27",
-   "checkedDate": "2026-11-27",
+   "checkedDate": "2026-12-14",
    "source": "TikTok 채용페이지",
    "sources": [
     {
@@ -809,7 +951,7 @@
    "feasibility": "중",
    "recommend": true,
    "fitReason": "콘텐츠 수급·딜 협상·IP 지식 요구로 라이선싱·공동제작 경력과 맞음, 셀럽·기획사 네트워크는 약점",
-   "note": "공식 페이지 미확인(본문 렌더링 안 됨). The Muse 기준 2026-01-29 게시, 60일 초과. 기존 Manager 공고(7600308397548357941)의 상위 직급 별도 공고"
+   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/14, Apply 버튼). 2026-01-29 게시 상시공고라 조기 마감 가능. 기존 Manager 공고(7600308397548357941)의 상위 직급 별도 공고"
   },
   {
    "id": "wife-tiktok-live-music-creator-growth-partnerships-kr",
@@ -841,25 +983,83 @@
    "person": "wife",
    "title": "Principal, Creator Activation & Development (South Korea)",
    "company": "TikTok (ByteDance)",
-   "url": "https://www.themuse.com/jobs/tiktok/principal-creator-activation-development-south-korea",
+   "url": "https://lifeattiktok.com/search/7600310462102456629",
    "deadline": null,
-   "status": "check",
+   "status": "open",
    "foundDate": "2026-11-27",
-   "checkedDate": "2026-11-27",
-   "source": "The Muse",
+   "checkedDate": "2026-12-14",
+   "source": "TikTok 채용페이지",
    "sources": [
+    {
+     "name": "TikTok 채용페이지",
+     "url": "https://lifeattiktok.com/search/7600310462102456629"
+    },
     {
      "name": "The Muse",
      "url": "https://www.themuse.com/jobs/tiktok/principal-creator-activation-development-south-korea"
     }
    ],
    "location": "서울",
-   "employmentType": "확인 필요",
+   "employmentType": "정규직(Regular)",
    "fitScore": 50,
    "feasibility": "중",
    "recommend": false,
    "fitReason": "크리에이터·MCN·스튜디오 대상 콘텐츠 수급/운영, 크리에이터 계약·IP 지식 우대. 크리에이터 관리 경력은 약함",
-   "note": "공식 페이지 미확인(TikTok-7600310462102456629). 플랫폼에서만 확인, 2026-01-29 게시, 60일 초과"
+   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/14). 서울 근무, 한·영 필수, 1~2명 리드. 2026-01-29 게시 상시공고"
+  },
+  {
+   "id": "wife-beablecompany-ip-producer-webtoon-shortdrama",
+   "person": "wife",
+   "title": "IP 프로듀서 (웹툰·IP 기반 숏폼드라마)",
+   "company": "비에이블컴퍼니(ShortFlow)",
+   "url": "https://www.wanted.co.kr/wd/374397",
+   "deadline": null,
+   "status": "check",
+   "foundDate": "2026-12-14",
+   "checkedDate": "2026-12-14",
+   "source": "원티드",
+   "sources": [
+    {
+     "name": "원티드",
+     "url": "https://www.wanted.co.kr/wd/374397"
+    }
+   ],
+   "location": "서울 서초구",
+   "employmentType": "확인 필요",
+   "fitScore": 70,
+   "feasibility": "중",
+   "recommend": true,
+   "fitReason": "웹툰·웹소설 IP 발굴→숏폼드라마화, 외부 제작사 관리·라이선싱(3~7년, 영어·중국어 우대) — IP 거래·숏드라마 제작·중국어 강점과 일치",
+   "note": "공식 페이지 미확인. 원티드 API 저장본(11/13) 기준 active, 마감일 없음 — 현재 모집 여부 직접 확인 필요"
+  },
+  {
+   "id": "wife-tiktok-creator-marketing-scaled-programs-manager-kr",
+   "person": "wife",
+   "title": "Manager, Creator Marketing - Scaled Programs & Emerging Verticals (South Korea)",
+   "company": "TikTok (ByteDance)",
+   "url": "https://lifeattiktok.com/search/7601057628278475061",
+   "deadline": null,
+   "status": "check",
+   "foundDate": "2026-12-14",
+   "checkedDate": "2026-12-14",
+   "source": "TikTok 채용페이지",
+   "sources": [
+    {
+     "name": "TikTok 채용페이지",
+     "url": "https://lifeattiktok.com/search/7601057628278475061"
+    },
+    {
+     "name": "The Muse",
+     "url": "https://www.themuse.com/jobs/tiktok/manager-creator-marketing-scaled-programs-emerging-verticals-south-korea"
+    }
+   ],
+   "location": "서울",
+   "employmentType": "확인 필요",
+   "fitScore": 35,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "한국 크리에이터 마케팅 프로그램 운영·본사 프로그램 현지화(5년+, 한·영) — 콘텐츠 경력은 있으나 크리에이터 마케팅·프로그램 매니지먼트 경험 약함",
+   "note": "공식 페이지 미확인(본문 렌더링 안 됨). The Muse 기준 2026-01-30 게시, 60일 초과"
   }
  ]
 }
