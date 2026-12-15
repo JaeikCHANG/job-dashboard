@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-14T13:40:00+09:00",
+ "lastUpdated": "2026-12-15T09:50:00+09:00",
  "note": "수동 검증·적합도 보강 데이터. postings.json 위에 덮어 표시됨(같은 id면 이 값 우선). 개인정보 없음.",
  "overrides": {
   "wife-hybe-pledis-video-content-planning": {
@@ -408,8 +408,9 @@
    "feasibility": "상",
    "recommend": true,
    "fitReason": "AI 숏드라마 제작 총괄 역할, 중국어·영어 우대와 일치. 단 1년 계약직 / 스푼랩스: 2026 상반기 매출 약 78%↑, 비글루 매출 약 6.5배↑, 국내 숏드라마 앱 매출 상위권, 2028 상장 목표(지디넷·한경 보도) — 성장 중",
-   "checkedDate": "2026-11-25",
-   "note": "원티드 API로 모집 중 확인"
+   "checkedDate": "2026-12-15",
+   "note": "원티드 원본 공고 마감 확인(12/15, wd/398918·wd/387264 모두 \"마감된 공고\" 표시, 387264는 398918과 같은 공고)",
+   "status": "closed"
   },
   "wife-viewscompany-youtube-content-pd": {
    "status": "open",
@@ -819,6 +820,22 @@
    "feasibility": "중",
    "recommend": false,
    "fitReason": "글로벌 영어 숏폼 콘텐츠 PD, 영어 기획 역량 필요. 상세 요건 미확인"
+  },
+  "wife-davinci-communication-pd-ad-389962": {
+   "fitScore": 20,
+   "feasibility": "상",
+   "recommend": false,
+   "fitReason": "광고영상 제작사 촬영·연출 실무 PD — 드라마·IP 제작 총괄 경력과 방향 다르고 직급 낮음",
+   "status": "check",
+   "note": "원티드 상세 미확인(아내 작업은 검색결과로 모집 중 추정, 12/15 재확인도 접근 차단) — 공식 페이지 미확인"
+  },
+  "wife-davinci-communication-video-pd-398668": {
+   "fitScore": 20,
+   "feasibility": "상",
+   "recommend": false,
+   "fitReason": "광고영상 제작사 촬영·연출 실무 PD — 드라마·IP 제작 총괄 경력과 방향 다르고 직급 낮음",
+   "status": "check",
+   "note": "원티드 상세 미확인(아내 작업은 검색결과로 모집 중 추정, 12/15 재확인도 접근 차단) — 공식 페이지 미확인"
   }
  },
  "add": [
@@ -877,9 +894,9 @@
    "company": "TikTok (ByteDance)",
    "url": "https://lifeattiktok.com/search/7600308397548357941",
    "deadline": null,
-   "status": "check",
+   "status": "open",
    "foundDate": "2026-11-26",
-   "checkedDate": "2026-11-26",
+   "checkedDate": "2026-12-15",
    "source": "TikTok 채용페이지 / The Muse",
    "sources": [
     {
@@ -897,7 +914,7 @@
    "feasibility": "중",
    "recommend": true,
    "fitReason": "디지털 오리지널 콘텐츠 수급·파트너 딜 협상 — IP 거래·라이선스·공동제작 경력과 맞음. 한국 셀럽·소속사·MCN 경험(5년+) 요구는 약점",
-   "note": "공식 페이지 본문 렌더링 안 됨(공식 페이지 미확인). The Muse 기준 2026-01-29 게시, 60일 초과"
+   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/15, 본문·Apply 버튼 표시). The Muse 기준 2026-01-29 게시 상시공고라 조기 마감 가능"
   },
   {
    "id": "wife-meitu-growth-influencer-marketing-manager-kr",
@@ -933,7 +950,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-11-27",
-   "checkedDate": "2026-12-14",
+   "checkedDate": "2026-12-15",
    "source": "TikTok 채용페이지",
    "sources": [
     {
@@ -951,7 +968,7 @@
    "feasibility": "중",
    "recommend": true,
    "fitReason": "콘텐츠 수급·딜 협상·IP 지식 요구로 라이선싱·공동제작 경력과 맞음, 셀럽·기획사 네트워크는 약점",
-   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/14, Apply 버튼). 2026-01-29 게시 상시공고라 조기 마감 가능. 기존 Manager 공고(7600308397548357941)의 상위 직급 별도 공고"
+   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/15, Apply 버튼). 2026-01-29 게시 상시공고라 조기 마감 가능. 기존 Manager 공고(7600308397548357941)의 상위 직급 별도 공고"
   },
   {
    "id": "wife-tiktok-live-music-creator-growth-partnerships-kr",
@@ -1093,6 +1110,60 @@
    "recommend": true,
    "fitReason": "크리에이터·미디어사 파트너십, 콘텐츠 라이선스 계약 협상, 유통 지표 분석(1년+, 한·영 유창) — 라이선싱·권리 협상 경력과 맞고 글로벌 성장 환경. 직급은 낮을 수 있음",
    "note": "공식 페이지 미확인(구글 채용 사이트 원문 링크 못 찾음). 2026-05-15 게시 재게시본 기준, 60일 초과 — 구글 채용 사이트에서 'Strategic Partner Manager YouTube Korean' 검색해 확인 필요"
+  },
+  {
+   "id": "wife-tiktok-flagship-events-programs-senior-manager-seoul",
+   "person": "wife",
+   "title": "Senior Manager, Flagship Events & Programs (Seoul) - TikTok Content Programs",
+   "company": "TikTok (ByteDance)",
+   "url": "https://lifeattiktok.com/search/7594816625746790661",
+   "deadline": null,
+   "status": "open",
+   "foundDate": "2026-12-15",
+   "checkedDate": "2026-12-15",
+   "source": "TikTok 채용페이지",
+   "sources": [
+    {
+     "name": "TikTok 채용페이지",
+     "url": "https://lifeattiktok.com/search/7594816625746790661"
+    },
+    {
+     "name": "The Muse",
+     "url": "https://www.themuse.com/jobs/tiktok/senior-manager-flagship-events-programs-seoul-tiktok-content-programs"
+    }
+   ],
+   "location": "서울",
+   "employmentType": "정규직",
+   "fitScore": 45,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "TikTok Awards·Creator Summit 등 대형 행사 기획·예산·벤더·출연자 관리(5년+) — 제작 총괄·예산 관리 경험은 활용되나 콘텐츠 제작이 아닌 이벤트 운영 중심",
+   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/15, Apply 버튼). 게시일·마감일 표시 없음"
+  },
+  {
+   "id": "wife-tiktok-creator-product-adoption-program-manager-seoul",
+   "person": "wife",
+   "title": "Program Manager - Creator Product Adoption (Seoul)",
+   "company": "TikTok (ByteDance)",
+   "url": "https://lifeattiktok.com/search/7600974282809674037",
+   "deadline": null,
+   "status": "open",
+   "foundDate": "2026-12-15",
+   "checkedDate": "2026-12-15",
+   "source": "TikTok 채용페이지",
+   "sources": [
+    {
+     "name": "TikTok 채용페이지",
+     "url": "https://lifeattiktok.com/search/7600974282809674037"
+    }
+   ],
+   "location": "서울",
+   "employmentType": "정규직",
+   "fitScore": 40,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "TV·영화 크리에이터 버티컬 대상 앱 기능 도입 캠페인 운영(3년+) — 방송·영화 업계 이해는 강점이나 프로덕트 운영 성격이라 제작 경력과 거리",
+   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/15, Apply 버튼). 게시일·마감일 표시 없음"
   }
  ]
 }
