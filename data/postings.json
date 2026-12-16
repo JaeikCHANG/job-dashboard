@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-16T08:18:27+09:00",
+ "lastUpdated": "2026-12-16T23:11:00+09:00",
  "items": [
   {
    "id": "wife-allmyanecdotes-artist-content-pd",
@@ -1725,6 +1725,32 @@
    "status": "open",
    "checkedDate": "2026-12-14",
    "foundDate": "2026-12-14"
+  },
+  {
+   "id": "wife-goldenwhales-ai-content-producer",
+   "person": "wife",
+   "title": "콘텐츠 AI 프로듀서",
+   "company": "골든웨일즈",
+   "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=327403",
+   "deadline": null,
+   "source": "미디어잡",
+   "note": "AI 콘텐츠 PD 키워드 검색. 뷰티 유튜브 크리에이터 영상 기획/편집 + 생성형AI 영상편집 도구 테스트·적용, 경력 2년 이상, 서울 성동구. WebFetch로 상시채용(채용시까지) 확인",
+   "status": "open",
+   "checkedDate": "2026-12-16",
+   "foundDate": "2026-12-16"
+  },
+  {
+   "id": "wife-codeit-video-pd",
+   "person": "wife",
+   "title": "영상 PD",
+   "company": "코드잇(Codeit)",
+   "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=324183",
+   "deadline": "2026-12-27",
+   "source": "미디어잡",
+   "note": "일반 PD 채용 검색에서 발견. 교육콘텐츠/브랜드콘텐츠 영상PD, 경력무관, 서울 중구. WebFetch로 마감일(12/27) 직접 확인",
+   "status": "open",
+   "checkedDate": "2026-12-16",
+   "foundDate": "2026-12-16"
   }
  ]
 }
