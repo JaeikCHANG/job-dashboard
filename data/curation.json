@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-15T09:50:00+09:00",
+ "lastUpdated": "2026-12-16T09:40:00+09:00",
  "note": "수동 검증·적합도 보강 데이터. postings.json 위에 덮어 표시됨(같은 id면 이 값 우선). 개인정보 없음.",
  "overrides": {
   "wife-hybe-pledis-video-content-planning": {
@@ -836,6 +836,14 @@
    "fitReason": "광고영상 제작사 촬영·연출 실무 PD — 드라마·IP 제작 총괄 경력과 방향 다르고 직급 낮음",
    "status": "check",
    "note": "원티드 상세 미확인(아내 작업은 검색결과로 모집 중 추정, 12/15 재확인도 접근 차단) — 공식 페이지 미확인"
+  },
+  "wife-allmyanecdotes-artist-content-pd": {
+   "status": "check",
+   "note": "공식 페이지 미확인(원티드 API·상세페이지 가져오기 권한 거부). 원티드 원본 공고, 경력 1~3년. 회사는 2026-04 시드 69억 유치(와우테일)",
+   "fitScore": 30,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "버추얼 아이돌 아티스트 영상 연출 실무(1~3년) — 제작 경력은 맞으나 CP·총괄 경력 대비 직급 낮고 아이돌 영상 중심"
   }
  },
  "add": [
@@ -896,7 +904,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-11-26",
-   "checkedDate": "2026-12-15",
+   "checkedDate": "2026-12-16",
    "source": "TikTok 채용페이지 / The Muse",
    "sources": [
     {
@@ -914,7 +922,7 @@
    "feasibility": "중",
    "recommend": true,
    "fitReason": "디지털 오리지널 콘텐츠 수급·파트너 딜 협상 — IP 거래·라이선스·공동제작 경력과 맞음. 한국 셀럽·소속사·MCN 경험(5년+) 요구는 약점",
-   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/15, 본문·Apply 버튼 표시). The Muse 기준 2026-01-29 게시 상시공고라 조기 마감 가능"
+   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/16, 본문·Apply 버튼 표시). The Muse 기준 2026-01-29 게시 상시공고라 조기 마감 가능"
   },
   {
    "id": "wife-meitu-growth-influencer-marketing-manager-kr",
@@ -1056,9 +1064,9 @@
    "company": "TikTok (ByteDance)",
    "url": "https://lifeattiktok.com/search/7601057628278475061",
    "deadline": null,
-   "status": "check",
+   "status": "open",
    "foundDate": "2026-12-14",
-   "checkedDate": "2026-12-14",
+   "checkedDate": "2026-12-16",
    "source": "TikTok 채용페이지",
    "sources": [
     {
@@ -1076,7 +1084,7 @@
    "feasibility": "중",
    "recommend": false,
    "fitReason": "한국 크리에이터 마케팅 프로그램 운영·본사 프로그램 현지화(5년+, 한·영) — 콘텐츠 경력은 있으나 크리에이터 마케팅·프로그램 매니지먼트 경험 약함",
-   "note": "공식 페이지 미확인(본문 렌더링 안 됨). The Muse 기준 2026-01-30 게시, 60일 초과"
+   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/16, 본문·Apply 버튼 표시). The Muse 기준 2026-01-30 게시 상시공고"
   },
   {
    "id": "wife-youtube-strategic-partner-manager-kr",
@@ -1164,6 +1172,35 @@
    "recommend": false,
    "fitReason": "TV·영화 크리에이터 버티컬 대상 앱 기능 도입 캠페인 운영(3년+) — 방송·영화 업계 이해는 강점이나 프로덕트 운영 성격이라 제작 경력과 거리",
    "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/15, Apply 버튼). 게시일·마감일 표시 없음"
+  },
+  {
+   "id": "wife-tiktok-creator-growth-program-manager-seoul",
+   "person": "wife",
+   "title": "Program Manager - Creator Growth (Seoul)",
+   "company": "TikTok (ByteDance)",
+   "url": "https://lifeattiktok.com/search/7600972909002082565",
+   "deadline": null,
+   "status": "open",
+   "foundDate": "2026-12-16",
+   "checkedDate": "2026-12-16",
+   "source": "TikTok 채용페이지",
+   "sources": [
+    {
+     "name": "TikTok 채용페이지",
+     "url": "https://lifeattiktok.com/search/7600972909002082565"
+    },
+    {
+     "name": "The Muse",
+     "url": "https://www.themuse.com/jobs/tiktok/program-manager-creator-growth-seoul"
+    }
+   ],
+   "location": "서울",
+   "employmentType": "정규직",
+   "fitScore": 40,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "TV·영화 크리에이터 1:1 파트너·교육 프로그램·MCN 제휴 운영(3년+) — 방송·영화 업계 이해는 강점이나 크리에이터 운영 성격이라 제작 경력과 거리",
+   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/16, Apply 버튼). The Muse 는 2026-01-30 게시·'no longer available'(10/30 저장본)로 표시 — 공식 기준 open, 조기 마감 가능"
   }
  ]
 }
