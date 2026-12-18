@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-18T08:13:30+09:00",
+ "lastUpdated": "2026-12-18T23:30:00+09:00",
  "items": [
   {
    "id": "wife-allmyanecdotes-artist-content-pd",
@@ -1751,6 +1751,19 @@
    "status": "open",
    "checkedDate": "2026-12-16",
    "foundDate": "2026-12-16"
+  },
+  {
+   "id": "wife-wavestudiolive-broadcast-pd",
+   "person": "wife",
+   "title": "방송 편성 기획/프로그램 제작/촬영 PD 채용",
+   "company": "웨이브스튜디오라이브(주)",
+   "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612160000806",
+   "deadline": "2027-01-15",
+   "source": "인크루트",
+   "note": "콘텐츠웨이브(Wavve) 본체가 아닌 자회사. 숏폼드라마/영화기획과는 결이 다른 일반 방송 PD 직무(참고/볼륨용), 서울 서초구, 경력직. WebFetch로 마감일 확인",
+   "status": "open",
+   "checkedDate": "2026-12-18",
+   "foundDate": "2026-12-18"
   }
  ]
 }
