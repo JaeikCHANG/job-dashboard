@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-17T09:45:00+09:00",
+ "lastUpdated": "2026-12-18T10:10:00+09:00",
  "note": "수동 검증·적합도 보강 데이터. postings.json 위에 덮어 표시됨(같은 id면 이 값 우선). 개인정보 없음.",
  "overrides": {
   "wife-hybe-pledis-video-content-planning": {
@@ -1002,9 +1002,9 @@
    "company": "TikTok (ByteDance)",
    "url": "https://lifeattiktok.com/search/7646360310790375685",
    "deadline": null,
-   "status": "open",
+   "status": "closed",
    "foundDate": "2026-11-27",
-   "checkedDate": "2026-11-27",
+   "checkedDate": "2026-12-18",
    "source": "TikTok 채용페이지",
    "sources": [
     {
@@ -1018,7 +1018,7 @@
    "feasibility": "하",
    "recommend": false,
    "fitReason": "크리에이터 성장·파트너십 업무이나 음악 크리에이터·아티스트 관계 중심으로 제작 경력과 거리",
-   "note": "Job Code A82659. 공식 페이지 Apply 버튼 확인(보조 조사 결과), 2026-06-02 게시"
+   "note": "공식 페이지(lifeattiktok) 마감 확인(12/18, 'This role is no longer available'). Job Code A82659. 공식 페이지 Apply 버튼 확인(보조 조사 결과), 2026-06-02 게시"
   },
   {
    "id": "wife-tiktok-creator-activation-development-principal-kr",
@@ -1172,9 +1172,9 @@
    "company": "TikTok (ByteDance)",
    "url": "https://lifeattiktok.com/search/7600974282809674037",
    "deadline": null,
-   "status": "open",
+   "status": "closed",
    "foundDate": "2026-12-15",
-   "checkedDate": "2026-12-15",
+   "checkedDate": "2026-12-18",
    "source": "TikTok 채용페이지",
    "sources": [
     {
@@ -1188,7 +1188,7 @@
    "feasibility": "중",
    "recommend": false,
    "fitReason": "TV·영화 크리에이터 버티컬 대상 앱 기능 도입 캠페인 운영(3년+) — 방송·영화 업계 이해는 강점이나 프로덕트 운영 성격이라 제작 경력과 거리",
-   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/15, Apply 버튼). 게시일·마감일 표시 없음"
+   "note": "공식 페이지(lifeattiktok) 마감 확인(12/18, 'This role is no longer available'). 공식 페이지(lifeattiktok) 모집 중 확인(12/15, Apply 버튼). 게시일·마감일 표시 없음"
   },
   {
    "id": "wife-tiktok-creator-growth-program-manager-seoul",
@@ -1197,9 +1197,9 @@
    "company": "TikTok (ByteDance)",
    "url": "https://lifeattiktok.com/search/7600972909002082565",
    "deadline": null,
-   "status": "open",
+   "status": "closed",
    "foundDate": "2026-12-16",
-   "checkedDate": "2026-12-16",
+   "checkedDate": "2026-12-18",
    "source": "TikTok 채용페이지",
    "sources": [
     {
@@ -1217,7 +1217,7 @@
    "feasibility": "중",
    "recommend": false,
    "fitReason": "TV·영화 크리에이터 1:1 파트너·교육 프로그램·MCN 제휴 운영(3년+) — 방송·영화 업계 이해는 강점이나 크리에이터 운영 성격이라 제작 경력과 거리",
-   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/16, Apply 버튼). The Muse 는 2026-01-30 게시·'no longer available'(10/30 저장본)로 표시 — 공식 기준 open, 조기 마감 가능"
+   "note": "공식 페이지(lifeattiktok) 마감 확인(12/18, 'This role is no longer available'). 공식 페이지(lifeattiktok) 모집 중 확인(12/16, Apply 버튼). The Muse 는 2026-01-30 게시·'no longer available'(10/30 저장본)로 표시 — 공식 기준 open, 조기 마감 가능"
   },
   {
    "id": "wife-tiktok-integrated-marketing-communications-manager-seoul",

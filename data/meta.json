@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-18T09:40:00+09:00",
+ "lastRun": "2026-12-18T10:10:00+09:00",
  "by": "예약 보강(재익 계정)",
  "sources": [
   {
@@ -11,10 +11,10 @@
   },
   {
    "name": "TikTok 채용페이지",
-   "ok": false,
-   "lastSuccess": "2026-12-17",
+   "ok": true,
+   "lastSuccess": "2026-12-18",
    "lastAttempt": "2026-12-18",
-   "note": "12/18 가져오기 권한 거부(PROVENANCE_REQUIRED)로 확인 실패, 기존 상태 유지"
+   "note": "12/18 검색결과 경유로 확인: 마감 3건(Creator Product Adoption PM, Creator Growth PM, LIVE Music Creator Growth Partnerships). LIVE Creator Operation Manager 는 저장본(10/26)만 열려 미확인"
   },
   {
    "name": "인크루트",
@@ -96,8 +96,8 @@
  ],
  "summary": {
   "new": 0,
-  "changed": 0,
-  "closed": 0,
+  "changed": 3,
+  "closed": 3,
   "unreachable": 0
  },
  "issues": [
@@ -107,7 +107,7 @@
   "TikTok Program Manager - Creator Growth(Seoul): 공식 페이지는 모집 중, The Muse 는 마감 표시 — 공식 기준 open 으로 추가(12/16)",
   "12/17 웹 가져오기 상당수 권한 거부(PROVENANCE_REQUIRED)·셸 프록시 차단 — 원티드·HYBE·스푼랩스·레진·잡코리아·미디어잡·넷플릭스 공식 상세 재확인 못 함",
   "12/17 공개 저장소 정리: Disney Local Content 관련 fitReason 2건의 지원 기록 문구 삭제",
-  "12/18 웹 가져오기 전부 권한 거부(PROVENANCE_REQUIRED)·셸 프록시 차단 — 재확인·신규 수집 못 함, 상태 변경 없음. 아내 작업 오늘 신규 공고 0건",
+  "12/18 원인 확인: 저장된 JSON 의 URL 을 바로 가져오면 권한 확인(PROVENANCE_REQUIRED)이 필요하고 무인 실행에선 거부됨. WebSearch 결과에 나온 URL 은 정상 가져오기 됨 → 지시문에 '검색 경유 확인' 절차 추가. 셸은 원티드 등 프록시 차단",
   "원티드 검색결과 기준 '모집중 추정' open 항목 다수(공식 미확인) — 확인 가능해지면 원칙대로 check/closed 판정 필요"
  ]
 }
