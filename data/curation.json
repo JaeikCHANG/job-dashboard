@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-18T10:10:00+09:00",
+ "lastUpdated": "2026-12-19T09:40:00+09:00",
  "note": "수동 검증·적합도 보강 데이터. postings.json 위에 덮어 표시됨(같은 id면 이 값 우선). 개인정보 없음.",
  "overrides": {
   "wife-hybe-pledis-video-content-planning": {
@@ -227,7 +227,7 @@
    "recommend": false,
    "fitReason": "필수: 대형 스튜디오·OTT 시리즈 개발·제작 8~10년 — 요구 경력 수준 높음",
    "status": "open",
-   "checkedDate": "2026-12-17",
+   "checkedDate": "2026-12-19",
    "note": "공식 페이지(disneycareers) 모집 중 확인(Apply Now, 2026-10-29 게시)"
   },
   "wife-disney-specialist-programming-2610": {
@@ -861,6 +861,14 @@
    "fitReason": "교육·브랜드 콘텐츠 영상 PD(경력무관) — 드라마·IP 제작 경력과 방향 다르고 직급 낮음",
    "status": "check",
    "note": "공식 페이지 미확인(미디어잡 12/17 접근 실패). 아내 작업 기준 마감 12/27"
+  },
+  "wife-wavestudiolive-broadcast-pd": {
+   "fitScore": 25,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "일반 방송 편성·제작·촬영 PD(웨이브 자회사) — 영상 제작 경력은 맞으나 숏드라마·IP 기획·글로벌 방향과 거리",
+   "status": "check",
+   "note": "공식 페이지 미확인(인크루트에만 게시, 플랫폼 기준 마감 2027-01-15). 공식 확인 전까지 check"
   }
  },
  "add": [
@@ -950,7 +958,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-11-26",
-   "checkedDate": "2026-12-14",
+   "checkedDate": "2026-12-19",
    "source": "Meitu 채용페이지",
    "sources": [
     {
