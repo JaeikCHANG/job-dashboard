@@ -910,7 +910,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-11-25",
-   "checkedDate": "2026-11-26",
+   "checkedDate": "2026-12-20",
    "source": "TikTok 채용페이지",
    "location": "서울",
    "employmentType": "정규직",
@@ -918,7 +918,7 @@
    "feasibility": "하",
    "recommend": false,
    "fitReason": "크리에이터 파트너십 업무이나 LIVE 크리에이터 영입·KPI 운영 중심으로 제작 경력과 거리. 한·영 유창 요구",
-   "note": "Job Code A256774A"
+   "note": "Job Code A256774A. 공식 페이지(lifeattiktok) 실시간 모집 중 확인(12/20, Apply Now)"
   },
   {
    "id": "wife-tiktok-content-acquisition-development-manager-kr",
@@ -958,7 +958,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-11-26",
-   "checkedDate": "2026-12-19",
+   "checkedDate": "2026-12-20",
    "source": "Meitu 채용페이지",
    "sources": [
     {
@@ -1236,7 +1236,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-12-17",
-   "checkedDate": "2026-12-17",
+   "checkedDate": "2026-12-20",
    "source": "TikTok 채용페이지",
    "sources": [
     {
@@ -1250,7 +1250,7 @@
    "feasibility": "중",
    "recommend": false,
    "fitReason": "마케팅 커뮤니케이션(IMC) 직무 — 콘텐츠 제작 경력과 거리, 상세 요건 미확인",
-   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/17, Apply Now, req A75892). 게시일 미표시"
+   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/20 재확인, Apply Now, req A75892). 게시일 미표시"
   }
  ]
 }

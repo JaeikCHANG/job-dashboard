@@ -1,20 +1,20 @@
 {
- "lastRun": "2026-12-19T09:40:00+09:00",
+ "lastRun": "2026-12-20T09:45:00+09:00",
  "by": "예약 보강(재익 계정)",
  "sources": [
   {
    "name": "원티드 API",
    "ok": false,
    "lastSuccess": "2026-11-26",
-   "note": "12/19 미시도(원티드 상세·API 가져오기 client_error 이력, 검색 스니펫만으로 판정 안 함). 기존 상태 유지",
-   "lastAttempt": "2026-12-19"
+   "note": "12/20 비에이블컴퍼니 wd/374397 검색 노출 후 가져오기 → client_error. 검색 스니펫만으로 판정 안 함, 기존 상태 유지",
+   "lastAttempt": "2026-12-20"
   },
   {
    "name": "TikTok 채용페이지",
-   "ok": false,
-   "lastSuccess": "2026-12-18",
-   "lastAttempt": "2026-12-19",
-   "note": "12/19 추적 공고(LIVE Creator Operation Manager·Flagship Events·IMC Manager) 모두 저장본(10월)만 열려 미확인, 상태 유지. Creator Activation Principal(7600310462102456629)은 검색 미노출"
+   "ok": true,
+   "lastSuccess": "2026-12-20",
+   "lastAttempt": "2026-12-20",
+   "note": "12/20 실시간 확인: LIVE Creator Operation Manager(A256774A)·IMC Manager(A75892) 모집 중. Flagship Events(7594816625746790661)는 저장본(10월)만 열려 미확인, Creator Activation Principal(7600310462102456629)은 상세 URL 검색 미노출 → 상태 유지"
   },
   {
    "name": "인크루트",
@@ -27,15 +27,15 @@
    "name": "Disney Careers",
    "ok": true,
    "lastSuccess": "2026-12-19",
-   "note": "12/19 검색 경유 확인: Manager, Local Content 실시간 모집 중. Senior Specialist·Specialist Programming 은 저장본만 열려 미확인(상태 유지)",
-   "lastAttempt": "2026-12-19"
+   "note": "12/20 Senior Specialist·Specialist Programming 저장본만 열려 미확인(상태 유지). Manager, Local Content 는 12/19 확인분 유지",
+   "lastAttempt": "2026-12-20"
   },
   {
    "name": "Netflix Careers",
    "ok": false,
    "lastSuccess": "2026-12-14",
-   "note": "12/19 explore.jobs.netflix.net 상세 URL 검색 미노출(ShowbizJobs 등 플랫폼만 노출), jobs.netflix.com 서울 페이지엔 목록 없음 → 확인 못 함, 상태 유지",
-   "lastAttempt": "2026-12-19"
+   "note": "12/20 explore.jobs.netflix.net 상세 URL 검색 미노출(ShowbizJobs·filmlocal 등 플랫폼만) → 확인 못 함, 상태 유지",
+   "lastAttempt": "2026-12-20"
   },
   {
    "name": "필름메이커스",
@@ -55,9 +55,9 @@
   {
    "name": "HYBE 채용페이지(greetinghr)",
    "ok": false,
-   "lastAttempt": "2026-12-19",
+   "lastAttempt": "2026-12-20",
    "lastSuccess": "2026-12-14",
-   "note": "12/19 careers.hybecorp.com·스푼랩스·레진 greetinghr 상세 URL 검색 미노출 → 확인 못 함, 상태 유지"
+   "note": "12/20 레진(kstd-lezhin) greetinghr 상세 URL 검색 미노출(인디스워크만) → 확인 못 함, 상태 유지. HYBE 개별 공고 미시도"
   },
   {
    "name": "쿠팡 채용페이지",
@@ -68,9 +68,9 @@
   {
    "name": "Meitu 채용페이지",
    "ok": true,
-   "lastAttempt": "2026-12-19",
-   "lastSuccess": "2026-12-19",
-   "note": "12/19 검색 경유 실시간 확인: Growth & Influencer Marketing Manager – Korea 모집 중"
+   "lastAttempt": "2026-12-20",
+   "lastSuccess": "2026-12-20",
+   "note": "12/20 검색 경유 실시간 확인: Growth & Influencer Marketing Manager – Korea 모집 중(Apply 버튼)"
   },
   {
    "name": "미디어잡",
