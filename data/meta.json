@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-20T09:45:00+09:00",
+ "lastRun": "2026-12-21T09:45:00+09:00",
  "by": "예약 보강(재익 계정)",
  "sources": [
   {
@@ -12,30 +12,30 @@
   {
    "name": "TikTok 채용페이지",
    "ok": true,
-   "lastSuccess": "2026-12-20",
-   "lastAttempt": "2026-12-20",
-   "note": "12/20 실시간 확인: LIVE Creator Operation Manager(A256774A)·IMC Manager(A75892) 모집 중. Flagship Events(7594816625746790661)는 저장본(10월)만 열려 미확인, Creator Activation Principal(7600310462102456629)은 상세 URL 검색 미노출 → 상태 유지"
+   "lastSuccess": "2026-12-21",
+   "lastAttempt": "2026-12-21",
+   "note": "12/21 실시간 확인: LIVE Creator Operation Manager(A256774A) 모집 중, Flagship Events(7594816625746790661) 'no longer available' → 마감 처리. Creator Activation Principal(7600310462102456629)은 상세 URL 검색 미노출(The Muse 저장본만) → 상태 유지. IMC Manager는 12/20 확인분 유지"
   },
   {
    "name": "인크루트",
-   "ok": false,
-   "lastSuccess": "2026-12-17",
-   "lastAttempt": "2026-12-18",
-   "note": "12/18 가져오기 권한 거부(PROVENANCE_REQUIRED)로 확인 실패, 기존 상태 유지"
+   "ok": true,
+   "lastSuccess": "2026-12-21",
+   "lastAttempt": "2026-12-21",
+   "note": "12/21 MYM 2611300000120 실시간 열림(접수 11/30~12/30, 바로지원) — 플랫폼이라 공식 미확인으로 check 유지. 2611300000119 는 서버 오류로 미확인"
   },
   {
    "name": "Disney Careers",
    "ok": true,
    "lastSuccess": "2026-12-19",
-   "note": "12/20 Senior Specialist·Specialist Programming 저장본만 열려 미확인(상태 유지). Manager, Local Content 는 12/19 확인분 유지",
-   "lastAttempt": "2026-12-20"
+   "note": "12/21 Senior Specialist·Specialist Programming 저장본만 열려 미확인(상태 유지). Manager, Local Content 는 12/19 확인분 유지",
+   "lastAttempt": "2026-12-21"
   },
   {
    "name": "Netflix Careers",
    "ok": false,
    "lastSuccess": "2026-12-14",
-   "note": "12/20 explore.jobs.netflix.net 상세 URL 검색 미노출(ShowbizJobs·filmlocal 등 플랫폼만) → 확인 못 함, 상태 유지",
-   "lastAttempt": "2026-12-20"
+   "note": "12/21 explore.jobs.netflix.net 상세 URL 검색 미노출(ShowbizJobs·filmlocal 등만). jobs.lever.co/netflix 'AV Producer - Korea' 저장본 발견(상태 미확인, 구 ATS라 미추가) → 상태 유지",
+   "lastAttempt": "2026-12-21"
   },
   {
    "name": "필름메이커스",
@@ -55,9 +55,9 @@
   {
    "name": "HYBE 채용페이지(greetinghr)",
    "ok": false,
-   "lastAttempt": "2026-12-20",
+   "lastAttempt": "2026-12-21",
    "lastSuccess": "2026-12-14",
-   "note": "12/20 레진(kstd-lezhin) greetinghr 상세 URL 검색 미노출(인디스워크만) → 확인 못 함, 상태 유지. HYBE 개별 공고 미시도"
+   "note": "12/21 HYBE·레진(kstd-lezhin) 상세 URL 검색 미노출(인디스워크·원티드만) → 확인 못 함, 상태 유지"
   },
   {
    "name": "쿠팡 채용페이지",
@@ -96,8 +96,8 @@
  ],
  "summary": {
   "new": 0,
-  "changed": 3,
-  "closed": 0,
+  "changed": 2,
+  "closed": 1,
   "unreachable": 0
  },
  "issues": [
@@ -110,6 +110,8 @@
   "12/18 원인 확인: 저장된 JSON 의 URL 을 바로 가져오면 권한 확인(PROVENANCE_REQUIRED)이 필요하고 무인 실행에선 거부됨. WebSearch 결과에 나온 URL 은 정상 가져오기 됨 → 지시문에 '검색 경유 확인' 절차 추가. 셸은 원티드 등 프록시 차단",
   "원티드 검색결과 기준 '모집중 추정' open 항목 다수(공식 미확인) — 확인 가능해지면 원칙대로 check/closed 판정 필요",
   "12/19 검색 미노출로 확인 못 함: Netflix 4건, HYBE·스푼랩스·레진 greetinghr, TikTok Creator Activation Principal. 원티드 전 항목 미확인(원티드 open 다수는 공식 미확인 상태)",
-  "12/19 웨이브스튜디오라이브 방송 PD(아내 12/18 추가): 인크루트에만 게시·공식 미확인이라 curation 에서 check 로 표시"
+  "12/19 웨이브스튜디오라이브 방송 PD(아내 12/18 추가): 인크루트에만 게시·공식 미확인이라 curation 에서 check 로 표시",
+  "12/21 TikTok 'Principal'·'Manager, Content Acquisition & Development - Celebrities and Digital Originals (South Korea)' The Muse 저장본만 확인(2026-01-29 게시, 60일 초과, lifeattiktok 상세 미노출) — 미추가. 공식 확인 시 적합도 검토 가치 있음(콘텐츠 수급·셀럽/MCN 딜, 5년+)",
+  "12/21 검색 미노출로 미확인: Creator Activation Principal(TikTok), Netflix 2건, HYBE·레진·스푼랩스 greetinghr 공고, 원티드 공고 전체, 티빙 Global Content Acquisition, 미디어잡 공고(스타쉽 12/31·코드잇 12/27 마감 예정)"
  ]
 }

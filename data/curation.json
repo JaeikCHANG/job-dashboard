@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-19T09:40:00+09:00",
+ "lastUpdated": "2026-12-21T09:45:00+09:00",
  "note": "수동 검증·적합도 보강 데이터. postings.json 위에 덮어 표시됨(같은 id면 이 값 우선). 개인정보 없음.",
  "overrides": {
   "wife-hybe-pledis-video-content-planning": {
@@ -910,7 +910,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-11-25",
-   "checkedDate": "2026-12-20",
+   "checkedDate": "2026-12-21",
    "source": "TikTok 채용페이지",
    "location": "서울",
    "employmentType": "정규직",
@@ -918,7 +918,7 @@
    "feasibility": "하",
    "recommend": false,
    "fitReason": "크리에이터 파트너십 업무이나 LIVE 크리에이터 영입·KPI 운영 중심으로 제작 경력과 거리. 한·영 유창 요구",
-   "note": "Job Code A256774A. 공식 페이지(lifeattiktok) 실시간 모집 중 확인(12/20, Apply Now)"
+   "note": "Job Code A256774A. 공식 페이지(lifeattiktok) 실시간 모집 중 확인(12/21, Apply Now)"
   },
   {
    "id": "wife-tiktok-content-acquisition-development-manager-kr",
@@ -1151,9 +1151,9 @@
    "company": "TikTok (ByteDance)",
    "url": "https://lifeattiktok.com/search/7594816625746790661",
    "deadline": null,
-   "status": "open",
+   "status": "closed",
    "foundDate": "2026-12-15",
-   "checkedDate": "2026-12-15",
+   "checkedDate": "2026-12-21",
    "source": "TikTok 채용페이지",
    "sources": [
     {
@@ -1171,7 +1171,7 @@
    "feasibility": "중",
    "recommend": false,
    "fitReason": "TikTok Awards·Creator Summit 등 대형 행사 기획·예산·벤더·출연자 관리(5년+) — 제작 총괄·예산 관리 경험은 활용되나 콘텐츠 제작이 아닌 이벤트 운영 중심",
-   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/15, Apply 버튼). 게시일·마감일 표시 없음"
+   "note": "공식 페이지(lifeattiktok) 12/21 확인: \"This role is no longer available\" — 마감. (12/15 모집 중 확인 이력)"
   },
   {
    "id": "wife-tiktok-creator-product-adoption-program-manager-seoul",
