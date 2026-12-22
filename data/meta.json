@@ -1,20 +1,20 @@
 {
- "lastRun": "2026-12-21T09:45:00+09:00",
+ "lastRun": "2026-12-22T09:50:00+09:00",
  "by": "예약 보강(재익 계정)",
  "sources": [
   {
    "name": "원티드 API",
    "ok": false,
    "lastSuccess": "2026-11-26",
-   "note": "12/20 비에이블컴퍼니 wd/374397 검색 노출 후 가져오기 → client_error. 검색 스니펫만으로 판정 안 함, 기존 상태 유지",
-   "lastAttempt": "2026-12-20"
+   "note": "12/22 원티드 wd 페이지는 client_error 이력으로 가져오기 생략, 검색 스니펫만으로 판정 안 함 → 기존 상태 유지",
+   "lastAttempt": "2026-12-22"
   },
   {
    "name": "TikTok 채용페이지",
    "ok": true,
-   "lastSuccess": "2026-12-21",
-   "lastAttempt": "2026-12-21",
-   "note": "12/21 실시간 확인: LIVE Creator Operation Manager(A256774A) 모집 중, Flagship Events(7594816625746790661) 'no longer available' → 마감 처리. Creator Activation Principal(7600310462102456629)은 상세 URL 검색 미노출(The Muse 저장본만) → 상태 유지. IMC Manager는 12/20 확인분 유지"
+   "lastSuccess": "2026-12-22",
+   "lastAttempt": "2026-12-22",
+   "note": "12/22 실시간 확인: 신규 서울 정규직 3건 모집 중(GTM Ops A50976, New Agency Growth Ops A39322, Advertiser Engagement GMPT A259326) → add. Creator Operation Manager(7395505799466354971)·Agency Growth Ops(7187323307481221432)·Content Ops Korea(7493482479698774280)는 저장본(10월)만 → 상태 유지/미추가. 7668543576079386933·7630671981658622261·7501577700474505490·7629324743556270389 마감(기존 목록 외). Creator Activation Principal 상세 URL 검색 미노출"
   },
   {
    "name": "인크루트",
@@ -27,15 +27,15 @@
    "name": "Disney Careers",
    "ok": true,
    "lastSuccess": "2026-12-19",
-   "note": "12/21 Senior Specialist·Specialist Programming 저장본만 열려 미확인(상태 유지). Manager, Local Content 는 12/19 확인분 유지",
-   "lastAttempt": "2026-12-21"
+   "note": "12/22 Manager, Local Content(12/20 저장본, Apply 표시)·Specialist/Senior Specialist Programming(저장본, 상태 불명) → 실시간 아님, checkedDate 유지. Manager, Local Contents(95320085904) client_error",
+   "lastAttempt": "2026-12-22"
   },
   {
    "name": "Netflix Careers",
    "ok": false,
    "lastSuccess": "2026-12-14",
-   "note": "12/21 explore.jobs.netflix.net 상세 URL 검색 미노출(ShowbizJobs·filmlocal 등만). jobs.lever.co/netflix 'AV Producer - Korea' 저장본 발견(상태 미확인, 구 ATS라 미추가) → 상태 유지",
-   "lastAttempt": "2026-12-21"
+   "note": "12/22 explore.jobs.netflix.net 상세 URL 검색 미노출(ShowbizJobs·filmlocal·구 Lever 저장본만) → 상태 유지",
+   "lastAttempt": "2026-12-22"
   },
   {
    "name": "필름메이커스",
@@ -55,9 +55,9 @@
   {
    "name": "HYBE 채용페이지(greetinghr)",
    "ok": false,
-   "lastAttempt": "2026-12-21",
+   "lastAttempt": "2026-12-22",
    "lastSuccess": "2026-12-14",
-   "note": "12/21 HYBE·레진(kstd-lezhin) 상세 URL 검색 미노출(인디스워크·원티드만) → 확인 못 함, 상태 유지"
+   "note": "12/22 HYBE·레진(kstd-lezhin)·스푼랩스(career.spoonlabs) 상세 URL 검색 미노출(인디스워크·원티드·리멤버만) → 상태 유지"
   },
   {
    "name": "쿠팡 채용페이지",
@@ -68,9 +68,9 @@
   {
    "name": "Meitu 채용페이지",
    "ok": true,
-   "lastAttempt": "2026-12-20",
-   "lastSuccess": "2026-12-20",
-   "note": "12/20 검색 경유 실시간 확인: Growth & Influencer Marketing Manager – Korea 모집 중(Apply 버튼)"
+   "lastAttempt": "2026-12-22",
+   "lastSuccess": "2026-12-22",
+   "note": "12/22 검색 경유 실시간 확인: Growth & Influencer Marketing Manager – Korea 모집 중. 그 외 Meitu 공고는 한국 근무 아님 또는 중국 근무 인턴(Social Media Marketing Intern, 북경·샤먼)이라 미추가"
   },
   {
    "name": "미디어잡",
@@ -95,9 +95,9 @@
   }
  ],
  "summary": {
-  "new": 0,
-  "changed": 2,
-  "closed": 1,
+  "new": 3,
+  "changed": 1,
+  "closed": 0,
   "unreachable": 0
  },
  "issues": [

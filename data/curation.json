@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-21T09:45:00+09:00",
+ "lastUpdated": "2026-12-22T09:50:00+09:00",
  "note": "수동 검증·적합도 보강 데이터. postings.json 위에 덮어 표시됨(같은 id면 이 값 우선). 개인정보 없음.",
  "overrides": {
   "wife-hybe-pledis-video-content-planning": {
@@ -958,7 +958,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-11-26",
-   "checkedDate": "2026-12-20",
+   "checkedDate": "2026-12-22",
    "source": "Meitu 채용페이지",
    "sources": [
     {
@@ -972,7 +972,7 @@
    "feasibility": "중",
    "recommend": false,
    "fitReason": "BeautyPlus·AI 이미지 앱 한국 크리에이터·인플루언서 그로스 마케팅, 중국어 활용 가능하나 제작 경력과 방향 다름",
-   "note": "공식 페이지 Apply 버튼 확인, 2026-08-12 게시"
+   "note": "공식 페이지 Apply 버튼 확인(12/22 검색 경유 실시간 재확인), 2026-08-12 게시"
   },
   {
    "id": "wife-tiktok-content-acquisition-development-principal-kr",
@@ -1251,6 +1251,81 @@
    "recommend": false,
    "fitReason": "마케팅 커뮤니케이션(IMC) 직무 — 콘텐츠 제작 경력과 거리, 상세 요건 미확인",
    "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/20 재확인, Apply Now, req A75892). 게시일 미표시"
+  },
+  {
+   "id": "wife-tiktok-live-gtm-operations-manager-kr",
+   "person": "wife",
+   "title": "Go To Market (GTM) Operations Manager - TikTok LIVE Streaming Platform (South Korea)",
+   "company": "TikTok (ByteDance)",
+   "url": "https://lifeattiktok.com/search/7283064988008433976",
+   "deadline": null,
+   "status": "open",
+   "foundDate": "2026-12-22",
+   "checkedDate": "2026-12-22",
+   "source": "TikTok 채용페이지",
+   "sources": [
+    {
+     "name": "TikTok 채용페이지",
+     "url": "https://lifeattiktok.com/search/7283064988008433976"
+    }
+   ],
+   "location": "서울",
+   "employmentType": "정규직",
+   "fitScore": 35,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "엔터·IT 3년+ 및 라이브 GTM·이벤트 운영 — 콘텐츠 제작보다 플랫폼 운영 성격, 중국어·영어 활용 가능",
+   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/22 실시간, Apply Now, req A50976). 요건: 게임·엔터·IT 3년+, 한국어 유창+중국어 또는 영어. 게시일 미표시"
+  },
+  {
+   "id": "wife-tiktok-live-new-agency-growth-operations-manager-kr",
+   "person": "wife",
+   "title": "New Agency Growth Operations Manager (South Korea) - TikTok LIVE",
+   "company": "TikTok (ByteDance)",
+   "url": "https://lifeattiktok.com/search/7620344353548699909",
+   "deadline": null,
+   "status": "open",
+   "foundDate": "2026-12-22",
+   "checkedDate": "2026-12-22",
+   "source": "TikTok 채용페이지",
+   "sources": [
+    {
+     "name": "TikTok 채용페이지",
+     "url": "https://lifeattiktok.com/search/7620344353548699909"
+    }
+   ],
+   "location": "서울",
+   "employmentType": "정규직",
+   "fitScore": 20,
+   "feasibility": "하",
+   "recommend": false,
+   "fitReason": "라이브 에이전시 신규 발굴·BD 직무 — 콘텐츠 제작 경력과 거리",
+   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/22 실시간, Apply Now, req A39322). 요건: B2B·플랫폼 운영+BD 경험, 한국어+중국어/영어. 게시일 미표시"
+  },
+  {
+   "id": "wife-tiktok-advertiser-engagement-creative-product-ops-kr",
+   "person": "wife",
+   "title": "Advertiser Engagement and Creative Product Operations Specialist, GMPT, TikTok Korea",
+   "company": "TikTok (ByteDance)",
+   "url": "https://lifeattiktok.com/search/7621823977641412869",
+   "deadline": null,
+   "status": "open",
+   "foundDate": "2026-12-22",
+   "checkedDate": "2026-12-22",
+   "source": "TikTok 채용페이지",
+   "sources": [
+    {
+     "name": "TikTok 채용페이지",
+     "url": "https://lifeattiktok.com/search/7621823977641412869"
+    }
+   ],
+   "location": "서울",
+   "employmentType": "정규직",
+   "fitScore": 25,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "광고 크리에이티브 상품 운영 — 광고·대행사 캠페인 경력 요구, 제작 경력 일부만 연결",
+   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/22 실시간, Apply Now, req A259326). 요건: 광고·커머셜 상품 운영 3년+, 한국어·영어 유창. 게시일 미표시"
   }
  ]
 }
