@@ -1,20 +1,20 @@
 {
- "lastRun": "2026-12-22T09:50:00+09:00",
+ "lastRun": "2026-12-23T09:50:00+09:00",
  "by": "예약 보강(재익 계정)",
  "sources": [
   {
    "name": "원티드 API",
    "ok": false,
    "lastSuccess": "2026-11-26",
-   "note": "12/22 원티드 wd 페이지는 client_error 이력으로 가져오기 생략, 검색 스니펫만으로 판정 안 함 → 기존 상태 유지",
-   "lastAttempt": "2026-12-22"
+   "note": "12/23 원티드 wd 페이지는 client_error 이력으로 가져오기 생략, 검색 스니펫만으로 판정 안 함 → 기존 상태 유지",
+   "lastAttempt": "2026-12-23"
   },
   {
    "name": "TikTok 채용페이지",
    "ok": true,
-   "lastSuccess": "2026-12-22",
-   "lastAttempt": "2026-12-22",
-   "note": "12/22 실시간 확인: 신규 서울 정규직 3건 모집 중(GTM Ops A50976, New Agency Growth Ops A39322, Advertiser Engagement GMPT A259326) → add. Creator Operation Manager(7395505799466354971)·Agency Growth Ops(7187323307481221432)·Content Ops Korea(7493482479698774280)는 저장본(10월)만 → 상태 유지/미추가. 7668543576079386933·7630671981658622261·7501577700474505490·7629324743556270389 마감(기존 목록 외). Creator Activation Principal 상세 URL 검색 미노출"
+   "lastSuccess": "2026-12-23",
+   "lastAttempt": "2026-12-23",
+   "note": "12/23 실시간 확인: Integrated Marketing Communications Manager(7678993013422999861) 모집 중. Creator Operation Manager·GTM Ops·Advertiser Engagement·Agency Acquisition(7670360606866721029, 목록 외)은 10월 저장본만 → 상태 유지. New Agency Growth Ops(7620344353548699909)·Creator Activation Principal 상세 검색 미노출. 7604749053864642869·7663463078721833269·7629180036176300341 'no longer available'(목록 외)"
   },
   {
    "name": "인크루트",
@@ -26,16 +26,16 @@
   {
    "name": "Disney Careers",
    "ok": true,
-   "lastSuccess": "2026-12-19",
-   "note": "12/22 Manager, Local Content(12/20 저장본, Apply 표시)·Specialist/Senior Specialist Programming(저장본, 상태 불명) → 실시간 아님, checkedDate 유지. Manager, Local Contents(95320085904) client_error",
-   "lastAttempt": "2026-12-22"
+   "lastSuccess": "2026-12-23",
+   "note": "12/23 Manager, Local Content(102574482656) 실시간 모집 중 확인. Specialist/Senior Specialist Programming 은 저장본(시점 불명)만 → checkedDate 유지. Senior Manager, Local Content Marketing(64889713168, 목록 외)은 일반 페이지로 리다이렉트",
+   "lastAttempt": "2026-12-23"
   },
   {
    "name": "Netflix Careers",
    "ok": false,
    "lastSuccess": "2026-12-14",
-   "note": "12/22 explore.jobs.netflix.net 상세 URL 검색 미노출(ShowbizJobs·filmlocal·구 Lever 저장본만) → 상태 유지",
-   "lastAttempt": "2026-12-22"
+   "note": "12/23 jobs.netflix.com 서울 페이지는 12/20 저장본, 공고 목록 없음. explore.jobs.netflix.net 상세 검색 미노출 → 상태 유지",
+   "lastAttempt": "2026-12-23"
   },
   {
    "name": "필름메이커스",
@@ -55,9 +55,9 @@
   {
    "name": "HYBE 채용페이지(greetinghr)",
    "ok": false,
-   "lastAttempt": "2026-12-22",
+   "lastAttempt": "2026-12-23",
    "lastSuccess": "2026-12-14",
-   "note": "12/22 HYBE·레진(kstd-lezhin)·스푼랩스(career.spoonlabs) 상세 URL 검색 미노출(인디스워크·원티드·리멤버만) → 상태 유지"
+   "note": "12/23 HYBE·스푼랩스·레진 greetinghr 상세 URL 검색 미노출(인디스워크·원티드·리멤버만) → 상태 유지"
   },
   {
    "name": "쿠팡 채용페이지",
@@ -68,9 +68,9 @@
   {
    "name": "Meitu 채용페이지",
    "ok": true,
-   "lastAttempt": "2026-12-22",
-   "lastSuccess": "2026-12-22",
-   "note": "12/22 검색 경유 실시간 확인: Growth & Influencer Marketing Manager – Korea 모집 중. 그 외 Meitu 공고는 한국 근무 아님 또는 중국 근무 인턴(Social Media Marketing Intern, 북경·샤먼)이라 미추가"
+   "lastAttempt": "2026-12-23",
+   "lastSuccess": "2026-12-23",
+   "note": "12/23 검색 경유 실시간 확인: Growth & Influencer Marketing Manager – Korea 모집 중(Apply). 5f39a18e 는 미국 근무라 미추가, yourator 31316(대만 근무, 2024 마감) 미추가"
   },
   {
    "name": "미디어잡",
@@ -95,8 +95,8 @@
   }
  ],
  "summary": {
-  "new": 3,
-  "changed": 1,
+  "new": 0,
+  "changed": 3,
   "closed": 0,
   "unreachable": 0
  },
@@ -112,6 +112,8 @@
   "12/19 검색 미노출로 확인 못 함: Netflix 4건, HYBE·스푼랩스·레진 greetinghr, TikTok Creator Activation Principal. 원티드 전 항목 미확인(원티드 open 다수는 공식 미확인 상태)",
   "12/19 웨이브스튜디오라이브 방송 PD(아내 12/18 추가): 인크루트에만 게시·공식 미확인이라 curation 에서 check 로 표시",
   "12/21 TikTok 'Principal'·'Manager, Content Acquisition & Development - Celebrities and Digital Originals (South Korea)' The Muse 저장본만 확인(2026-01-29 게시, 60일 초과, lifeattiktok 상세 미노출) — 미추가. 공식 확인 시 적합도 검토 가치 있음(콘텐츠 수급·셀럽/MCN 딜, 5년+)",
-  "12/21 검색 미노출로 미확인: Creator Activation Principal(TikTok), Netflix 2건, HYBE·레진·스푼랩스 greetinghr 공고, 원티드 공고 전체, 티빙 Global Content Acquisition, 미디어잡 공고(스타쉽 12/31·코드잇 12/27 마감 예정)"
+  "12/21 검색 미노출로 미확인: Creator Activation Principal(TikTok), Netflix 2건, HYBE·레진·스푼랩스 greetinghr 공고, 원티드 공고 전체, 티빙 Global Content Acquisition, 미디어잡 공고(스타쉽 12/31·코드잇 12/27 마감 예정)",
+  "12/23 신규 탐색(MiniMax·Kling·DramaBox/ReelShort·PixVerse/Vidu·CapCut/Dreamina·중국어 검색): 한국 근무 모집 중 공고 없음. VidRush Marketing Manager(서울 원격)·MeshyAI B2B Marketing Manager(Korea, 북경) 마감. HoYoverse 커뮤니티 운영 신입(Korea)은 신입·인턴형·저장본이라 미추가. MiniMax 공고는 feishu 게시판(검색 미노출)",
+  "12/23 검색 미노출로 미확인: Netflix 2건, HYBE·레진·스푼랩스 greetinghr, 원티드 전체, 티빙 Global Content Acquisition, 미디어잡(스타쉽 12/31·코드잇 12/27), 인크루트 MYM 2건(12/30 마감)"
  ]
 }

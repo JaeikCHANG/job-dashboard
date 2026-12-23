@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-22T09:50:00+09:00",
+ "lastUpdated": "2026-12-23T09:50:00+09:00",
  "note": "수동 검증·적합도 보강 데이터. postings.json 위에 덮어 표시됨(같은 id면 이 값 우선). 개인정보 없음.",
  "overrides": {
   "wife-hybe-pledis-video-content-planning": {
@@ -227,8 +227,8 @@
    "recommend": false,
    "fitReason": "필수: 대형 스튜디오·OTT 시리즈 개발·제작 8~10년 — 요구 경력 수준 높음",
    "status": "open",
-   "checkedDate": "2026-12-19",
-   "note": "공식 페이지(disneycareers) 모집 중 확인(Apply Now, 2026-10-29 게시)"
+   "checkedDate": "2026-12-23",
+   "note": "공식 페이지(disneycareers) 모집 중 확인(Apply Now, 2026-10-29 게시, 12/23 실시간 재확인)"
   },
   "wife-disney-specialist-programming-2610": {
    "fitScore": 55,
@@ -958,7 +958,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-11-26",
-   "checkedDate": "2026-12-22",
+   "checkedDate": "2026-12-23",
    "source": "Meitu 채용페이지",
    "sources": [
     {
@@ -1236,7 +1236,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-12-17",
-   "checkedDate": "2026-12-20",
+   "checkedDate": "2026-12-23",
    "source": "TikTok 채용페이지",
    "sources": [
     {
