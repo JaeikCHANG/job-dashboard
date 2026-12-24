@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-23T09:50:00+09:00",
+ "lastUpdated": "2026-12-24T09:40:00+09:00",
  "note": "수동 검증·적합도 보강 데이터. postings.json 위에 덮어 표시됨(같은 id면 이 값 우선). 개인정보 없음.",
  "overrides": {
   "wife-hybe-pledis-video-content-planning": {
@@ -719,8 +719,8 @@
   },
   "wife-mym-entertainment-film-pd-incruit": {
    "status": "check",
-   "checkedDate": "2026-12-14",
-   "note": "공식 페이지 미확인. 인크루트 게시 중(접수 11/30~12/30, 채용 시 마감)",
+   "checkedDate": "2026-12-24",
+   "note": "공식 페이지 미확인. 인크루트 12/24 실시간 게시 중(영화/드라마 제작 PD 경력 5년+, 접수 11/30~12/30, 조기 마감 가능)",
    "fitScore": 55,
    "feasibility": "중",
    "recommend": false,
