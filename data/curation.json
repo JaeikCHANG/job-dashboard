@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-24T09:40:00+09:00",
+ "lastUpdated": "2026-12-28T09:50:00+09:00",
  "note": "수동 검증·적합도 보강 데이터. postings.json 위에 덮어 표시됨(같은 id면 이 값 우선). 개인정보 없음.",
  "overrides": {
   "wife-hybe-pledis-video-content-planning": {
@@ -719,8 +719,8 @@
   },
   "wife-mym-entertainment-film-pd-incruit": {
    "status": "check",
-   "checkedDate": "2026-12-27",
-   "note": "공식 페이지 미확인. 인크루트 12/27 실시간 게시 중(영화/드라마 제작 PD 경력 5년+, 접수 11/30~12/30, 조기 마감 가능)",
+   "checkedDate": "2026-12-28",
+   "note": "공식 페이지 미확인. 인크루트 12/28 실시간 게시 중(영화/드라마 제작 PD 경력 5년+, 접수 11/30~12/30, 조기 마감 가능)",
    "fitScore": 55,
    "feasibility": "중",
    "recommend": false,
@@ -859,8 +859,9 @@
    "feasibility": "상",
    "recommend": false,
    "fitReason": "교육·브랜드 콘텐츠 영상 PD(경력무관) — 드라마·IP 제작 경력과 방향 다르고 직급 낮음",
-   "status": "check",
-   "note": "공식 페이지 미확인(미디어잡 12/17 접근 실패). 아내 작업 기준 마감 12/27"
+   "status": "closed",
+   "checkedDate": "2026-12-28",
+   "note": "게시 마감일(12/27) 경과로 마감 처리. 공식 페이지 미확인(미디어잡 12/17 접근 실패)"
   },
   "wife-wavestudiolive-broadcast-pd": {
    "fitScore": 25,
@@ -910,7 +911,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-11-25",
-   "checkedDate": "2026-12-27",
+   "checkedDate": "2026-12-28",
    "source": "TikTok 채용페이지",
    "location": "서울",
    "employmentType": "정규직",
@@ -958,7 +959,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-11-26",
-   "checkedDate": "2026-12-27",
+   "checkedDate": "2026-12-28",
    "source": "Meitu 채용페이지",
    "sources": [
     {
@@ -1236,7 +1237,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-12-17",
-   "checkedDate": "2026-12-27",
+   "checkedDate": "2026-12-28",
    "source": "TikTok 채용페이지",
    "sources": [
     {
@@ -1261,7 +1262,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-12-22",
-   "checkedDate": "2026-12-27",
+   "checkedDate": "2026-12-28",
    "source": "TikTok 채용페이지",
    "sources": [
     {
@@ -1326,6 +1327,56 @@
    "recommend": false,
    "fitReason": "광고 크리에이티브 상품 운영 — 광고·대행사 캠페인 경력 요구, 제작 경력 일부만 연결",
    "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/22 실시간, Apply Now, req A259326). 요건: 광고·커머셜 상품 운영 3년+, 한국어·영어 유창. 게시일 미표시"
+  },
+  {
+   "id": "wife-disney-senior-manager-local-content-marketing-publicity",
+   "person": "wife",
+   "title": "Senior Manager, Local Content Marketing and Publicity",
+   "company": "월트디즈니컴퍼니(The Walt Disney Company)",
+   "url": "https://www.disneycareers.com/en/job/seoul/senior-manager-local-content-marketing-and-publicity/391/102617752192",
+   "deadline": null,
+   "status": "check",
+   "foundDate": "2026-12-28",
+   "checkedDate": "2026-12-28",
+   "source": "Disney Careers",
+   "sources": [
+    {
+     "name": "Disney Careers",
+     "url": "https://www.disneycareers.com/en/job/seoul/senior-manager-local-content-marketing-and-publicity/391/102617752192"
+    }
+   ],
+   "location": "서울",
+   "employmentType": "정규직",
+   "fitScore": 35,
+   "feasibility": "하",
+   "recommend": false,
+   "fitReason": "Disney+ 한국 콘텐츠 마케팅·홍보 시니어 — 콘텐츠 이해는 맞으나 마케팅·PR 전문 경력 요구 가능성, 제작·기획 경력과 직접 연결 약함",
+   "note": "공식 페이지 저장본(12/26)만 확인 — Apply Now 표시, 2026-10-30 게시, Job ID 10164103. 실시간 확인 전까지 check"
+  },
+  {
+   "id": "wife-openart-marketing-manager-korea",
+   "person": "wife",
+   "title": "Marketing Manager, Korea",
+   "company": "OpenArt",
+   "url": "https://www.shecodes.io/jobs/marketing-manager-korea-openart-6499cf",
+   "deadline": null,
+   "status": "check",
+   "foundDate": "2026-12-28",
+   "checkedDate": "2026-12-28",
+   "source": "SheCodes(채용 집계)",
+   "sources": [
+    {
+     "name": "SheCodes",
+     "url": "https://www.shecodes.io/jobs/marketing-manager-korea-openart-6499cf"
+    }
+   ],
+   "location": "서울(상주)",
+   "employmentType": "정규직",
+   "fitScore": 40,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "AI 이미지·영상 생성 플랫폼 한국 마케팅 — AI 영상 도구 이해·크리에이터 콘텐츠 경험은 연결되나 퍼포먼스·그로스 마케팅 중심일 가능성",
+   "note": "공식 페이지 미확인. 집계 사이트 12/28 'Actively hiring', 2026-12-22 게시. 요건·연봉 미확인"
   }
  ]
 }

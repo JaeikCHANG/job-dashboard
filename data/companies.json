@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-21T09:45:00+09:00",
+ "lastUpdated": "2026-12-28T09:50:00+09:00",
  "companies": [
   {
    "name": "Meitu",
@@ -360,6 +360,26 @@
    "note": "드라마 제작·해외 유통 직무",
    "addedDate": "2026-12-14",
    "source": "12/14 사용자 요청(글로벌·대기업·중국계 진출 기업 확대)"
+  },
+  {
+   "name": "OpenArt",
+   "nameLocal": "OpenArt",
+   "category": "AI 이미지·영상 생성 플랫폼",
+   "koreaPresence": "서울 마케팅 매니저 채용 중(집계 사이트 기준, 12/22 게시)",
+   "careersUrl": null,
+   "note": "AI 이미지·영상·스토리·광고 생성 플랫폼. 한국 시장 마케팅 직무 — 공식 채용페이지 미확인",
+   "addedDate": "2026-12-28",
+   "source": "12/28 예약 보강 신규 기업 발굴(SheCodes 집계)"
+  },
+  {
+   "name": "Higgsfield AI",
+   "nameLocal": "Higgsfield AI",
+   "category": "AI 영상 생성",
+   "koreaPresence": "서울 현지 채용(Strategic Account Executive, Korea — 광고·엔터, 12/3 게시)",
+   "careersUrl": null,
+   "note": "생성형 AI 영상 제작 도구. 한국 광고·엔터 고객 대상 B2B 영업 직무 — 영상 기획·제작 직무 생기면 검토",
+   "addedDate": "2026-12-28",
+   "source": "12/28 예약 보강 신규 기업 발굴(Menlo Ventures 채용보드)"
   }
  ],
  "trends": [
