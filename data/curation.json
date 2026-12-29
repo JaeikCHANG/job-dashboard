@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-28T09:50:00+09:00",
+ "lastUpdated": "2026-12-29T09:45:00+09:00",
  "note": "수동 검증·적합도 보강 데이터. postings.json 위에 덮어 표시됨(같은 id면 이 값 우선). 개인정보 없음.",
  "overrides": {
   "wife-hybe-pledis-video-content-planning": {
@@ -719,8 +719,8 @@
   },
   "wife-mym-entertainment-film-pd-incruit": {
    "status": "check",
-   "checkedDate": "2026-12-28",
-   "note": "공식 페이지 미확인. 인크루트 12/28 실시간 게시 중(영화/드라마 제작 PD 경력 5년+, 접수 11/30~12/30, 조기 마감 가능)",
+   "checkedDate": "2026-12-29",
+   "note": "공식 페이지 미확인. 인크루트 12/29 실시간 게시 중(영화/드라마 제작 PD 경력 5년+, 접수 11/30~12/30, 조기 마감 가능)",
    "fitScore": 55,
    "feasibility": "중",
    "recommend": false,
@@ -959,7 +959,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-11-26",
-   "checkedDate": "2026-12-28",
+   "checkedDate": "2026-12-29",
    "source": "Meitu 채용페이지",
    "sources": [
     {
@@ -973,7 +973,7 @@
    "feasibility": "중",
    "recommend": false,
    "fitReason": "BeautyPlus·AI 이미지 앱 한국 크리에이터·인플루언서 그로스 마케팅, 중국어 활용 가능하나 제작 경력과 방향 다름",
-   "note": "공식 페이지 Apply 버튼 확인(12/26 검색 경유 실시간 재확인), 2026-08-12 게시"
+   "note": "공식 페이지 Apply 버튼 확인(12/29 검색 경유 실시간 재확인), 2026-08-12 게시"
   },
   {
    "id": "wife-tiktok-content-acquisition-development-principal-kr",
@@ -1237,7 +1237,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-12-17",
-   "checkedDate": "2026-12-28",
+   "checkedDate": "2026-12-29",
    "source": "TikTok 채용페이지",
    "sources": [
     {
@@ -1251,7 +1251,7 @@
    "feasibility": "중",
    "recommend": false,
    "fitReason": "마케팅 커뮤니케이션(IMC) 직무 — 콘텐츠 제작 경력과 거리, 상세 요건 미확인",
-   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/20 재확인, Apply Now, req A75892). 게시일 미표시"
+   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/29 재확인, Apply Now, req A75892). 게시일 미표시"
   },
   {
    "id": "wife-tiktok-live-gtm-operations-manager-kr",
@@ -1262,7 +1262,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-12-22",
-   "checkedDate": "2026-12-28",
+   "checkedDate": "2026-12-29",
    "source": "TikTok 채용페이지",
    "sources": [
     {
@@ -1276,7 +1276,7 @@
    "feasibility": "중",
    "recommend": false,
    "fitReason": "엔터·IT 3년+ 및 라이브 GTM·이벤트 운영 — 콘텐츠 제작보다 플랫폼 운영 성격, 중국어·영어 활용 가능",
-   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/22 실시간, Apply Now, req A50976). 요건: 게임·엔터·IT 3년+, 한국어 유창+중국어 또는 영어. 게시일 미표시"
+   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/29 실시간, Apply Now, req A50976). 요건: 게임·엔터·IT 3년+, 한국어 유창+중국어 또는 영어. 게시일 미표시"
   },
   {
    "id": "wife-tiktok-live-new-agency-growth-operations-manager-kr",
@@ -1287,7 +1287,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-12-22",
-   "checkedDate": "2026-12-27",
+   "checkedDate": "2026-12-29",
    "source": "TikTok 채용페이지",
    "sources": [
     {
@@ -1301,7 +1301,7 @@
    "feasibility": "하",
    "recommend": false,
    "fitReason": "라이브 에이전시 신규 발굴·BD 직무 — 콘텐츠 제작 경력과 거리",
-   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/22 실시간, Apply Now, req A39322). 요건: B2B·플랫폼 운영+BD 경험, 한국어+중국어/영어. 게시일 미표시"
+   "note": "공식 페이지(lifeattiktok) 모집 중 확인(12/29 실시간, Apply Now, req A39322). 요건: B2B·플랫폼 운영+BD 경험, 한국어+중국어/영어. 게시일 미표시"
   },
   {
    "id": "wife-tiktok-advertiser-engagement-creative-product-ops-kr",
