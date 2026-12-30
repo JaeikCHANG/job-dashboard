@@ -1,41 +1,41 @@
 {
- "lastRun": "2026-12-29T09:45:00+09:00",
+ "lastRun": "2026-12-30T09:50:00+09:00",
  "by": "예약 보강(재익 계정)",
  "sources": [
   {
    "name": "원티드 API",
    "ok": false,
    "lastSuccess": "2026-11-26",
-   "note": "12/28 wd/374397(비에이블컴퍼니) client_error — 검색 스니펫만으로 판정 안 함 → 기존 상태 유지",
-   "lastAttempt": "2026-12-28"
+   "note": "12/30 wd/374397(비에이블컴퍼니) client_error → 상태 유지. 상세페이지 wd/404722(모다이브) 실시간 열림 → 신규 추가, wd/400471(네티 클리프 중국사업) 마감 표시(기존 목록 외)",
+   "lastAttempt": "2026-12-30"
   },
   {
    "name": "TikTok 채용페이지",
    "ok": true,
-   "lastSuccess": "2026-12-29",
-   "lastAttempt": "2026-12-29",
-   "note": "12/29 검색 경유 실시간 확인: GTM Ops·IMC Manager·New Agency Growth Apply Now 유지. Creator Operation Manager(7395505799466354971)·Advertiser Engagement·Creator Activation Principal 은 검색 미노출(상태·checkedDate 유지). 7637465063202490629·7630671981658622261·7594816625746790661·7493482479698774280 no longer available(기존 목록 외)"
+   "lastSuccess": "2026-12-30",
+   "lastAttempt": "2026-12-30",
+   "note": "12/30 검색 경유 확인: IMC Manager(7678993013422999861) Apply Now(저장본 표시 없음) → checkedDate 갱신. Creator Operation Manager·GTM Ops·Music Creator Growth 는 10월 저장본만 → 상태·checkedDate 유지. Creator Activation Principal·Advertiser Engagement·New Agency Growth 검색 미노출. 7604749053864642869·7653002211049130245·7654794449616701701 no longer available(기존 목록 외). Category Head(TikTok Shop)·Client Partner Personal Care 는 커머스·영업 직무라 미추가"
   },
   {
    "name": "인크루트",
    "ok": true,
    "lastSuccess": "2026-12-29",
-   "lastAttempt": "2026-12-29",
-   "note": "12/29 MYM 2611300000119(제작 PD) 실시간 바로지원, 12/30 마감 — 플랫폼이라 check 유지. 2611300000120(기획 PD)은 SERVER_ERROR로 미확인(상태·checkedDate 유지)"
+   "lastAttempt": "2026-12-30",
+   "note": "12/30 MYM 2611300000119·2611300000120 모두 SERVER_ERROR → 상태·checkedDate 유지(접수 12/30 오늘 마감)"
   },
   {
    "name": "Disney Careers",
    "ok": true,
    "lastSuccess": "2026-12-27",
-   "note": "12/29 Manager, Local Content·Senior Manager Local Content Marketing and Publicity 는 12/28 저장본, Programming 2건은 저장본(Apply 버튼 없음) → 상태·checkedDate 유지",
-   "lastAttempt": "2026-12-29"
+   "note": "12/30 Manager, Local Content·Senior Manager Local Content Marketing and Publicity 모두 12/29 저장본(Apply Now) → 상태·checkedDate 유지",
+   "lastAttempt": "2026-12-30"
   },
   {
    "name": "Netflix Careers",
    "ok": false,
    "lastSuccess": "2026-12-14",
-   "note": "12/29 jobs.netflix.com 서울 페이지 12/28 저장본, 목록 미렌더링(explore.jobs.netflix.net 상세 검색 미노출) → 상태 유지",
-   "lastAttempt": "2026-12-29"
+   "note": "12/30 jobs.netflix.com 서울 페이지 12/28 저장본, 목록 미렌더링(explore.jobs.netflix.net 상세 검색 미노출) → 상태 유지",
+   "lastAttempt": "2026-12-30"
   },
   {
    "name": "필름메이커스",
@@ -95,8 +95,8 @@
   }
  ],
  "summary": {
-  "new": 0,
-  "changed": 5,
+  "new": 1,
+  "changed": 1,
   "closed": 0,
   "unreachable": 0
  },
