@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-30T09:50:00+09:00",
+ "lastRun": "2026-12-31T09:50:00+09:00",
  "by": "예약 보강(재익 계정)",
  "sources": [
   {
@@ -11,17 +11,17 @@
   },
   {
    "name": "TikTok 채용페이지",
-   "ok": true,
+   "ok": false,
    "lastSuccess": "2026-12-30",
-   "lastAttempt": "2026-12-30",
-   "note": "12/30 검색 경유 확인: IMC Manager(7678993013422999861) Apply Now(저장본 표시 없음) → checkedDate 갱신. Creator Operation Manager·GTM Ops·Music Creator Growth 는 10월 저장본만 → 상태·checkedDate 유지. Creator Activation Principal·Advertiser Engagement·New Agency Growth 검색 미노출. 7604749053864642869·7653002211049130245·7654794449616701701 no longer available(기존 목록 외). Category Head(TikTok Shop)·Client Partner Personal Care 는 커머스·영업 직무라 미추가"
+   "lastAttempt": "2026-12-31",
+   "note": "12/31 검색 경유: Creator Operation Manager·IMC Manager·GTM Ops 모두 10월 저장본만 반환 → 상태·checkedDate 유지. 기존 목록 외 7654520119935093045·7670360606866721029·7657438275422095669·7501577700474505490 no longer available. Korea 인턴 2건(7630671981658622261·7678981675926243589 등)은 인턴이라 미추가. Creator Activation Principal·Advertiser Engagement·New Agency Growth 검색 미노출"
   },
   {
    "name": "인크루트",
-   "ok": true,
+   "ok": false,
    "lastSuccess": "2026-12-29",
-   "lastAttempt": "2026-12-30",
-   "note": "12/30 MYM 2611300000119·2611300000120 모두 SERVER_ERROR → 상태·checkedDate 유지(접수 12/30 오늘 마감)"
+   "lastAttempt": "2026-12-31",
+   "note": "12/31 MYM 2611300000119·2611300000120 SERVER_ERROR(모바일 robots 차단) → 접수기간 12/30 경과로 두 항목 마감 처리"
   },
   {
    "name": "Disney Careers",
@@ -68,9 +68,9 @@
   {
    "name": "Meitu 채용페이지",
    "ok": true,
-   "lastAttempt": "2026-12-29",
-   "lastSuccess": "2026-12-29",
-   "note": "12/29 검색 경유 실시간 확인: Growth & Influencer Marketing Manager – Korea Apply 표시(2026-08-12 게시)"
+   "lastAttempt": "2026-12-31",
+   "lastSuccess": "2026-12-31",
+   "note": "12/31 검색 경유 실시간 확인: Growth & Influencer Marketing Manager – Korea Apply 표시(2026-08-12 게시)"
   },
   {
    "name": "미디어잡",
@@ -92,12 +92,19 @@
    "lastAttempt": "2026-12-14",
    "lastSuccess": "2026-12-14",
    "note": "글로벌 엔터 기업 서울 공고 목록(47건). 넷플릭스·디즈니·Eyeline·Deluxe 등"
+  },
+  {
+   "name": "LlamaGen 채용페이지",
+   "ok": true,
+   "lastAttempt": "2026-12-31",
+   "lastSuccess": "2026-12-31",
+   "note": "12/31 검색 경유 실시간 확인: Marketing Manager, Korea(서울) 지원 양식 열림 → 신규 추가"
   }
  ],
  "summary": {
   "new": 1,
   "changed": 1,
-  "closed": 0,
+  "closed": 2,
   "unreachable": 0
  },
  "issues": [
@@ -122,6 +129,7 @@
   "12/26 검색 미노출·저장본으로 미확인: HYBE·레진·스푼랩스 greetinghr, 원티드 전체(비에이블컴퍼니 IP 프로듀서 포함), 티빙 잡코리아 GI_Read/50260095(Global Content Acquisition, 잡코리아 표시 12/26 마감), 미디어잡(코드잇 12/27·스타쉽 12/31 마감 예정), Netflix 상세 2건, TikTok·Disney 상세(저장본). 신규 탐색(ByteDance·Kuaishou·Tencent·iQIYI·Meitu·중국어 검색): 한국 근무 모집 중 신규 없음",
   "12/27 검색 미노출·저장본으로 미확인: HYBE·레진·스푼랩스 greetinghr, 원티드 전체, 티빙 잡코리아 GI_Read/50260095, 미디어잡(코드잇 12/27 마감일 당일·스타쉽 12/31), Netflix 상세 2건, Disney Programming 2건(저장본), TikTok Creator Activation Principal(lifeattiktok 상세 미노출), MYM 기획 PD(인크루트 SERVER_ERROR). 신규 탐색(TikTok·Kling·MiniMax·PixVerse·중국어 검색): 한국 근무 모집 중 신규 없음",
   "12/28 검색 미노출·저장본으로 미확인: HYBE·레진·스푼랩스 greetinghr, 원티드 전체, 티빙 잡코리아 GI_Read/50260095, 미디어잡(스타쉽 12/31 마감 예정), Netflix 상세 2건, Disney 3건(저장본), TikTok New Agency Growth(저장본)·Advertiser Engagement·Creator Activation Principal, MYM 기획 PD(인크루트 SERVER_ERROR, 12/30 마감). 코드잇 영상 PD 는 게시 마감일(12/27) 경과로 closed. 신규: OpenArt Marketing Manager, Korea(집계 사이트만, check)·Disney Senior Manager Local Content Marketing and Publicity(저장본, check). 신규 기업 2곳(OpenArt·Higgsfield AI) 추가, 동향은 특정 기업 신규 사건 없어 미추가",
-  "12/29 검색 미노출·저장본으로 미확인: HYBE·레진·스푼랩스 greetinghr, 원티드 전체, 티빙 잡코리아 GI_Read/50260095, 미디어잡(스타쉽 12/31 마감 예정), Netflix 상세 2건, Disney 4건(저장본), TikTok Creator Operation·Advertiser Engagement·Creator Activation Principal, MYM 기획 PD(인크루트 SERVER_ERROR, 12/30 마감). postings.json 은 12/19 이후 아내 작업 신규 추가 없음. 신규 탐색(TikTok·Kling·Hailuo·PixVerse·Dreamina·중국어 검색): 한국 근무 모집 중 신규 없음"
+  "12/29 검색 미노출·저장본으로 미확인: HYBE·레진·스푼랩스 greetinghr, 원티드 전체, 티빙 잡코리아 GI_Read/50260095, 미디어잡(스타쉽 12/31 마감 예정), Netflix 상세 2건, Disney 4건(저장본), TikTok Creator Operation·Advertiser Engagement·Creator Activation Principal, MYM 기획 PD(인크루트 SERVER_ERROR, 12/30 마감). postings.json 은 12/19 이후 아내 작업 신규 추가 없음. 신규 탐색(TikTok·Kling·Hailuo·PixVerse·Dreamina·중국어 검색): 한국 근무 모집 중 신규 없음",
+  "12/31 신규 탐색(Kling/Kuaishou·CapCut/Dreamina·MiniMax·DramaBox·중국어 검색): LlamaGen.Ai 한국 마케팅 매니저 1건 추가. VidRush Marketing Manager(서울 원격)는 10/4 삭제, MOLOCO Senior Marketing Manager Korea 는 저장본·애드테크 B2B라 미추가. 검색 미노출: 스타쉽엔터테인먼트(미디어잡, 12/31 마감)·원티드·HYBE·Netflix·Disney 상세"
  ]
 }
