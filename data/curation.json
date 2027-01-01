@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-31T09:50:00+09:00",
+ "lastUpdated": "2027-01-01T09:50:00+09:00",
  "note": "수동 검증·적합도 보강 데이터. postings.json 위에 덮어 표시됨(같은 id면 이 값 우선). 개인정보 없음.",
  "overrides": {
   "wife-hybe-pledis-video-content-planning": {
@@ -699,10 +699,10 @@
    "fitReason": "유튜브 채널 썸네일·숏폼 편집 실무(파견직), CP·기획 경력과 거리 멂"
   },
   "wife-starship-entertainment-content-pd": {
-   "status": "check",
-   "checkedDate": "2026-12-14",
+   "status": "closed",
+   "checkedDate": "2027-01-01",
    "deadline": "2026-12-31",
-   "note": "공식 페이지 미확인. 미디어잡 게시 중(접수 9/29~12/31)",
+   "note": "접수기간(9/29~12/31) 경과로 마감 처리. 공식 페이지 미확인(미디어잡 게시 기준)",
    "fitScore": 25,
    "feasibility": "중",
    "recommend": false,
@@ -1412,7 +1412,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-12-31",
-   "checkedDate": "2026-12-31",
+   "checkedDate": "2027-01-01",
    "source": "LlamaGen 채용페이지",
    "sources": [
     {
@@ -1426,7 +1426,7 @@
    "feasibility": "중",
    "recommend": false,
    "fitReason": "AI 만화·애니메이션 생성 툴의 한국 마케팅(캠페인 운영·한국어 카피) — AI 콘텐츠 관심과 맞닿으나 제작·기획보다 마케팅 직무",
-   "note": "공식 채용페이지(llamagen.ai/careers) 12/31 실시간 확인, 지원서 제출 양식 열림. 게시일·경력 연차·연봉 미표기"
+   "note": "공식 채용페이지(llamagen.ai/careers) 1/1 검색 경유 실시간 재확인, 지원서 제출 양식 열림. 게시일·경력 연차·연봉 미표기"
   }
  ]
 }
