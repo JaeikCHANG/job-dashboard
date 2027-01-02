@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2027-01-01T09:50:00+09:00",
+ "lastUpdated": "2027-01-02T09:50:00+09:00",
  "note": "수동 검증·적합도 보강 데이터. postings.json 위에 덮어 표시됨(같은 id면 이 값 우선). 개인정보 없음.",
  "overrides": {
   "wife-hybe-pledis-video-content-planning": {
@@ -1387,7 +1387,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-12-30",
-   "checkedDate": "2026-12-30",
+   "checkedDate": "2027-01-02",
    "source": "원티드",
    "sources": [
     {
@@ -1412,7 +1412,7 @@
    "deadline": null,
    "status": "open",
    "foundDate": "2026-12-31",
-   "checkedDate": "2027-01-01",
+   "checkedDate": "2027-01-02",
    "source": "LlamaGen 채용페이지",
    "sources": [
     {
@@ -1426,7 +1426,32 @@
    "feasibility": "중",
    "recommend": false,
    "fitReason": "AI 만화·애니메이션 생성 툴의 한국 마케팅(캠페인 운영·한국어 카피) — AI 콘텐츠 관심과 맞닿으나 제작·기획보다 마케팅 직무",
-   "note": "공식 채용페이지(llamagen.ai/careers) 1/1 검색 경유 실시간 재확인, 지원서 제출 양식 열림. 게시일·경력 연차·연봉 미표기"
+   "note": "공식 채용페이지(llamagen.ai/careers) 1/2 검색 경유 실시간 재확인, 지원서 제출 양식 열림. 게시일·경력 연차·연봉 미표기"
+  },
+  {
+   "id": "wife-meitu-marketing-consultant-korea",
+   "person": "wife",
+   "title": "本地運營顧問(韓國) Marketing Consultant (Korea)",
+   "company": "Meitu (美图)",
+   "url": "https://img.cake.me/companies/meitu-740e16/jobs/marketing-consultant-korea",
+   "deadline": null,
+   "status": "check",
+   "foundDate": "2027-01-02",
+   "checkedDate": "2027-01-02",
+   "source": "Cake",
+   "sources": [
+    {
+     "name": "Cake",
+     "url": "https://img.cake.me/companies/meitu-740e16/jobs/marketing-consultant-korea"
+    }
+   ],
+   "location": "한국(원격)",
+   "employmentType": "확인 필요",
+   "fitScore": 35,
+   "feasibility": "중",
+   "recommend": false,
+   "fitReason": "한국 시장 트렌드·SNS·KOL/KOC·현지 에이전시 관리 — 한국 시장 콘텐츠 운영과 맞닿으나 제작·기획보다 마케팅 운영, 영어(TOEIC 800+) 요구",
+   "note": "공식 페이지 미확인. Cake 저장본(약 1개월 전 갱신, 지원 버튼 미확인)에서만 확인 — 3년 경력, 영어 우수·중국어 우대, 원격·한국 기반"
   }
  ]
 }
